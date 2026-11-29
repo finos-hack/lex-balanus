@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lex-balanus.local/schemas/provenance_stamp.schema.json",
+  "title": "ProvenanceStamp",
+  "description": "Attached to every model response that contributes to an artifact (PRD spec/40 §6.3). Records what actually happened; the full reproducibility manifest is ADR-017b.",
+  "type": "object",
+  "required": [
+    "task_id",
+    "model_requested",
+    "model_served",
+    "provider",
+    "params",
+    "request_id",
+    "timestamp",
+    "app_commit",
+    "registry_version",
+    "prompt_hash",
+    "input_hash",
+    "output_hash",
+    "fallback_history",
+    "cost"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "model_requested": {
+      "type": "string"
+    },
+    "model_served": {
+      "type": "string"
+    },
+    "provider": {
+      "type": "string"
+    },
+    "params": {
+      "type": "object"
+    },
+    "request_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "app_commit": {
+      "type": "string"
+    },
+    "registry_version": {
+      "type": "string",
+      "description": "sha256 of models.yaml at call time"
+    },
+    "prompt_hash": {
+      "type": "string"
+    },
+    "skill_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fallback_history": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "input_hash": {
+      "type": "string"
+    },
+    "output_hash": {
+      "type": "string"
+    },
+    "resolution_source": {
+      "enum": [
+        "program_override",
+        "user_override",
+        "default"
+      ]
+    },
+    "repair_attempts": {
+      "type": "integer"
+    },
+    "connection": {
+      "type": "string",
+      "description": "Name of the connection in models.yaml settings.connections (\"openrouter\" when none are configured)."
+    },
+    "connection_type": {
+      "enum": [
+        "openrouter",
+        "openai_compatible",
+        "azure_openai",
+        "anthropic",
+        "bedrock"
+      ]
+    },
+    "endpoint": {
+      "type": "string",
+      "description": "Host the call went to. Host only: never a path, key or token."
+    },
+    "region": {
+      "type": "string",
+      "description": "Cloud region, where the connection has one (e.g. Bedrock)."
+    },
+    "deployment": {
+      "type": "string",
+      "description": "Provider-side model ID actually requested: an Azure deployment name, a Bedrock model or inference-profile ID, or the OpenRouter slug."
+    },
+    "cost_basis": {
+      "enum": [
+        "provider_reported",
+        "price_table",
+        "unpriced"
+      ],
+      "description": "Where cost.usd came from. 'unpriced' means no price is configured and usd is 0."
+    },
+    "params_dropped": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Task parameters this connection does not accept and that were not sent."
+    },
+    "independence": {
+      "type": "object",
+      "description": "For tasks that must be independent of another task: the rule applied and the models it was checked against. 'different_model' (same maker allowed) appears only under a locked program policy the install permits, with its recorded basis.",
+      "required": [
+        "rule",
+        "checked_against"
+      ],
+      "properties": {
+        "rule": {
+          "enum": [
+            "different_maker",
+            "different_model"
+          ]
+        },
+        "checked_against": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "basis": {
+          "type": "string"
+        }
+      }
+    },
+    "privacy": {
+      "type": "object",
+      "description": "On sensitive tasks: how zero data retention was secured — requested per call (OpenRouter), or attested by the connection's configuration with its recorded basis and review date.",
+      "required": [
+        "zdr"
+      ],
+      "properties": {
+        "zdr": {
+          "enum": [
+            "requested_per_call",
+            "attested_by_connection"
+          ]
+        },
+        "data_collection": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "reviewed_on": {
+          "type": "string"
+        }
+      }
+    },
+    "cost": {
+      "type": "object",
+      "required": [
+        "prompt_tokens",
+        "completion_tokens",
+        "usd"
+      ],
+      "properties": {
+        "prompt_tokens": {
+          "type": "integer"
+        },
+        "completion_tokens": {
+          "type": "integer"
+        },
+        "usd": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

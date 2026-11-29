@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Lex Balanus — classic view</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOmJmNzU2OTMyLWRmZmYtNDVjMC1hNzE4LTI4NGNiNzJhYmE0MwAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoFPJs2xfd+KDzLrgpY2NR5wAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6N2E3MWZkNTgtMTRiZi00M2RjLTk3YmEtODA3MzdjMWM2MGU0bHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaJIRE/vsIf/tXe0eQhZFfyUAAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIFJZdOwZ4SCF/Pu7xNi6S1tk+mcqc43OKNU4gYmqKaG/pGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2j02MwF6eCp6S7ZQMLz19tYAAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFggVCcwnYpkF0Br9Y+zpcEOpZOjltD8FP82cLylvZlunWZkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTpiZjc1NjkzMi1kZmZmLTQ1YzAtYTcxOC0yODRjYjcyYWJhNDMvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDo0NzE0NzJiMS0wODU5LTQ3MTEtYWQ1ZC01ZWQ5MzBlMDVkY2JyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggUll07BnhIIX8+7vE2LpLW2T6Zypzjc4o1TiBiaopob+iY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYIOyJl4YdvQ6lhBjW2SbynW0d/jf0spuzf3STm2cEpl5LomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYID01B8VRziO4RsoSsDs6Ffs7dljchSIlgJcAohRMoPAadGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { color-scheme:dark; --bg:#11141a; --panel:#1a1f29; --line:#2a3140; --text:#e6e9ef; --dim:#8b93a5; --acc:#5b8def; --ok:#3fb27f; --warn:#d9a441; --bad:#e06c6c; }
+  body.light { color-scheme:light; --bg:#f5f7fa; --panel:#ffffff; --line:#d7dce4; --text:#1b2029; --dim:#586274; --acc:#2f6fe0; --ok:#1a7f37; --warn:#9a6a17; --bad:#c0392b; }
+  body.light #ledger { background:rgba(0,0,0,.02); }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 -apple-system, "Segoe UI", Helvetica, sans-serif; }
+  header { display:flex; align-items:baseline; gap:16px; padding:10px 18px; border-bottom:1px solid var(--line); }
+  header h1 { font-size:16px; margin:0; } .dim { color:var(--dim); }
+  #spend { color:var(--dim); font-size:12px; margin-left:auto; }
+  #errbar { display:none; background:#3a1f22; color:var(--bad); padding:8px 18px; white-space:pre-wrap; font-size:12.5px; }
+  .layout { display:grid; grid-template-columns:210px 1fr 360px; grid-template-rows:1fr 32vh;
+            grid-template-areas:"nav work ledger" "nav term term"; height:calc(100vh - 46px); }
+  .col { border-right:1px solid var(--line); overflow-y:auto; }
+  #right { grid-area:work; }
+  .col h2, #left h2 { font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--dim); padding:12px 14px 4px; margin:0; }
+  .prog { padding:8px 14px; cursor:pointer; border-left:3px solid transparent; }
+  .prog:hover { background:var(--panel); }
+  .prog.sel { border-left-color:var(--acc); background:var(--panel); }
+  .newprog { display:flex; gap:6px; padding:10px 14px; }
+  input, textarea, select { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:6px; padding:7px 9px; font:inherit; width:100%; }
+  button { background:var(--acc); color:#fff; border:0; border-radius:6px; padding:7px 14px; font:inherit; cursor:pointer; }
+  .dlbtn { background:var(--panel); color:var(--dim); border:1px solid var(--line); }
+  .dlbtn:hover, .kebab:hover { color:var(--text); }
+  button:disabled { opacity:.45; cursor:default; }
+  .chat { display:flex; flex-direction:column; height:100%; overflow:hidden; }
+  .msgs { flex:1; overflow-y:auto; padding:16px; display:flex; flex-direction:column; }
+  .m { max-width:82%; margin-bottom:12px; padding:10px 13px; border-radius:10px; white-space:pre-wrap; }
+  .m.user { background:#26436e; margin-left:auto; }
+  .m.assistant { background:var(--panel); border:1px solid var(--line); }
+  .m .who { font-size:10px; color:var(--dim); text-transform:uppercase; letter-spacing:.06em; margin-bottom:4px; }
+  .inputrow { display:flex; gap:8px; padding:12px; }
+  .inputrow textarea { resize:none; }
+  .tabs { display:flex; flex-wrap:wrap; border-bottom:1px solid var(--line); }
+  .tabs div { padding:9px 12px; cursor:pointer; color:var(--dim); white-space:nowrap; font-size:13.5px; }
+  .tabs div.on { color:var(--text); border-bottom:2px solid var(--acc); }
+  .pane { padding:14px; }
+  pre { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px; overflow:auto; font-size:11.5px; max-height:42vh; }
+  .badge { display:inline-block; padding:2px 9px; border-radius:99px; font-size:11px; border:1px solid var(--line); }
+  .badge.ratified { color:var(--ok); border-color:var(--ok); }
+  .badge.awaiting { color:var(--warn); border-color:var(--warn); }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  td, th { text-align:left; padding:6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  label { display:block; font-size:11px; color:var(--dim); margin:10px 0 3px; text-transform:uppercase; letter-spacing:.06em; }
+  .hidden { display:none !important; }
+
+  .present-toggle { margin-left:auto; font-size:12px; color:var(--dim); cursor:pointer; user-select:none; }
+  body.present .pane button, body.present .pane textarea, body.present .pane select, body.present .pane input,
+  body.present #inputrow, body.present #terminal .inputrow { display:none !important; }
+  .ovstage { display:flex; gap:12px; align-items:flex-start; border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:7px; }
+  .ovstage .dot { font-size:16px; line-height:1.2; }
+  .ovstage .body { flex:1; } .ovstage .ph { font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--dim); }
+  .dlog { border-left:2px solid var(--line); padding:5px 0 5px 10px; margin:5px 0; font-size:12px; }
+
+  #left { grid-area:nav; display:flex; flex-direction:column; overflow:hidden; border-right:1px solid var(--line); }
+  .leftscroll { flex:1; overflow-y:auto; }
+  .lsec-head { cursor:pointer; }
+  .navlink { display:block; padding:6px 14px; color:var(--acc); text-decoration:none; font-size:12.5px; }
+  .navlink:hover { background:var(--panel); }
+  .userstrip { display:flex; align-items:center; gap:9px; padding:10px 14px; border-top:1px solid var(--line); }
+  .avatar { width:28px; height:28px; border-radius:50%; background:var(--acc); color:#fff; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:600; flex:0 0 auto; }
+  .uname { flex:1; font-size:12.5px; line-height:1.2; }
+  .ro-toggle { font-size:11px; color:var(--dim); cursor:pointer; white-space:nowrap; display:flex; align-items:center; gap:4px; margin:0; text-transform:none; letter-spacing:0; }
+  .ro-toggle input { width:auto; }
+  /* right column = read-only ledger (spec/55 §5) */
+  #ledger { grid-area:ledger; overflow-y:auto; border-left:1px solid var(--line); background:rgba(255,255,255,.015); }
+  .ledgerhead { font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--dim); padding:12px 14px 6px; position:sticky; top:0; background:var(--bg); }
+  #ledger-body { padding:0 14px 16px; }
+  .ledsec { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--dim); margin:14px 0 5px; font-weight:600; }
+  .ledcard { border:1px solid var(--line); border-left:2px solid var(--acc); border-radius:0 6px 6px 0; padding:6px 9px; margin-bottom:6px; font-size:12px; }
+  .ledconv { border:1px solid var(--line); border-radius:8px; padding:7px 10px; margin-bottom:6px; font-size:12px; white-space:pre-wrap; }
+  /* bottom = the terminal (always visible, contextual) */
+  #terminal { grid-area:term; display:flex; flex-direction:column; overflow:hidden; border-top:1px solid var(--line); background:var(--panel); }
+  #term-resize { flex:0 0 auto; height:6px; cursor:ns-resize; background:var(--line); opacity:.5; }
+  #term-resize:hover, body.resizing #term-resize { opacity:1; background:var(--acc); }
+  .termhead { flex:0 0 auto; padding:6px 14px; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--dim); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:10px; }
+  #terminal .msgs { flex:1; overflow-y:auto; padding:12px 14px; display:flex; flex-direction:column; }
+  #terminal .inputrow { flex:0 0 auto; }
+  #midhint { margin:auto; text-align:center; max-width:80%; }
+  .m.user { align-self:flex-end; } .m.assistant { align-self:flex-start; }
+  /* teal = a document the WORKBENCH produced (open & read) */
+  .doclink { display:inline-block; background:#159b8a; color:#fff !important; padding:7px 13px; border-radius:6px; font-size:13px; font-weight:600; text-decoration:none; margin:3px 6px 3px 0; }
+  .doclink::before { content:"\1F4C4  "; }
+  .doclink:hover { filter:brightness(1.12); }
+  /* violet = a GUIDE / instructions (reference reading), clearly a button, not a badge */
+  .guidelink { display:inline-block; background:#7c6cd6; color:#fff !important; padding:7px 13px; border-radius:6px; font-size:12.5px; font-weight:600; text-decoration:none; margin:3px 6px 3px 0; }
+  .guidelink:hover { filter:brightness(1.12); }
+  #tabhint { padding:7px 14px; font-size:12px; color:var(--dim); border-bottom:1px solid var(--line); background:rgba(91,141,239,.06); }
+  #tabhint a { color:var(--acc); margin-left:6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lex Balanus <span class="dim">M1 · advisory prototype</span></h1>
+  <a href="/v2" style="font-size:12px; color:var(--acc); text-decoration:none;">Try the new interface →</a>
+  <span id="spend"></span>
+</header>
+<div id="errbar"></div>
+<div class="layout">
+  <div id="left">
+    <div class="leftscroll">
+      <h2>Guides</h2>
+      <a class="navlink" href="/reading-guide.html" target="_blank">How to read Lex Balanus</a>
+      <a class="navlink" href="/about.html" target="_blank">About Lex Balanus &amp; the method</a>
+      <a class="navlink" href="/guide.html" target="_blank">Reviewer's Guide — Refactor</a>
+      <a class="navlink" href="/guide-redesign.html" target="_blank">Reviewer's Guide — Redesign</a>
+      <h2>Programs</h2>
+      <div id="proglist"></div>
+      <div class="newprog">
+        <input id="newname" placeholder="new-program-slug" />
+        <button id="newbtn">+</button>
+      </div>
+    </div>
+    <div class="userstrip">
+      <div class="avatar">MH</div>
+      <div class="uname">Mike Hsu<div class="dim" style="font-size:10px;">Program Owner</div></div>
+      <label class="ro-toggle" title="Switch between dark and light mode"><input type="checkbox" id="theme-mode"> <span id="theme-label">☾ Dark mode</span></label>
+    </div>
+  </div>
+  <div class="col" id="right">
+    <div class="tabs">
+      <div id="tab-overview" class="on">Overview</div>
+      <div id="tab-purpose">Purpose</div>
+      <div id="tab-corpus">Corpus</div>
+      <div id="tab-blueprint">Derived Blueprint</div>
+      <div id="tab-refactor">Refactor</div>
+      <div id="tab-redesign">Redesign</div>
+      <div id="tab-target">Target Blueprint</div>
+      <div id="tab-align">Align</div>
+      <div id="tab-setup">Setup</div>
+    </div>
+    <div id="tabhint"></div>
+    <div class="pane" id="pane-overview"><div class="dim">Select a program to see its pipeline.</div></div>
+    <div class="pane hidden" id="pane-purpose"><div class="dim">Select a program first.</div></div>
+    <div class="pane hidden" id="pane-corpus"></div>
+    <div class="pane hidden" id="pane-blueprint"></div>
+    <div class="pane hidden" id="pane-refactor"></div>
+    <div class="pane hidden" id="pane-redesign"></div>
+    <div class="pane hidden" id="pane-target"></div>
+    <div class="pane hidden" id="pane-align"></div>
+    <div class="pane hidden" id="pane-setup"></div>
+  </div>
+  <div id="ledger">
+    <div class="ledgerhead">Record — <span id="ledger-scope">overview</span></div>
+    <div id="ledger-body"><div class="dim">Select a program.</div></div>
+  </div>
+  <div id="terminal">
+    <div id="term-resize" title="Drag to resize"></div>
+    <div class="termhead"><b id="term-label">Interview</b><span class="dim" id="term-sub"></span></div>
+    <div class="msgs" id="msgs"><div class="dim" id="midhint">Create or select a program to begin the Phase 0 interview.</div></div>
+    <div class="inputrow hidden" id="inputrow">
+      <textarea id="msgbox" rows="2" placeholder="Your answer…"></textarea>
+      <button id="sendbtn">Send</button>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* Dependency-free UI. Any uncaught error is shown in the red bar, never a blank page. */
+
+var state = { pid: null, programs: [], busy: false, complete: false, purpose: null, models: null,
+              termMode: "interview", disco: null, discoQa: "", discoResult: null };
+function freshDisco() { return { started: false, msgs: [], questions: null, idx: 0, qa: [], phase: "topic", terms: "" }; }
+
+function $(id) { return document.getElementById(id); }
+function el(tag, attrs, children) {
+  var n = document.createElement(tag);
+  attrs = attrs || {};
+  Object.keys(attrs).forEach(function (k) {
+    if (k === "class") n.className = attrs[k];
+    else if (k === "text") n.textContent = attrs[k];
+    else if (k.indexOf("on") === 0) n.addEventListener(k.slice(2), attrs[k]);
+    else n.setAttribute(k, attrs[k]);
+  });
+  (children || []).forEach(function (c) { n.appendChild(c); });
+  return n;
+}
+function showError(msg) { var b = $("errbar"); b.textContent = msg; b.style.display = msg ? "block" : "none"; }
+window.addEventListener("error", function (e) { showError("UI error: " + e.message); });
+
+function api(path, method, body) {
+  var opts = { method: method || "GET", headers: { "Content-Type": "application/json" } };
+  if (body !== undefined) opts.body = JSON.stringify(body);
+  return fetch(path, opts).then(function (r) {
+    return r.json().catch(function () { return {}; }).then(function (data) {
+      if (!r.ok) throw new Error(data.detail || (r.status + " " + r.statusText));
+      return data;
+    });
+  });
+}
+
+/* Multipart POST for document uploads. No Content-Type header — the browser
+   sets the multipart boundary itself. Mirrors api()'s error handling. */
+function apiUpload(path, formData) {
+  return fetch(path, { method: "POST", body: formData }).then(function (r) {
+    return r.json().catch(function () { return {}; }).then(function (data) {
+      if (!r.ok) throw new Error(data.detail || (r.status + " " + r.statusText));
+      return data;
+    });
+  });
+}
+
+/* Run a slow model-backed action on a button with a live elapsed timer so a
+   1-2 minute wait reads as "working", not "frozen". Restores the label on error. */
+function runSlow(btn, baseLabel, promiseFn) {
+  var t0 = Date.now();
+  btn.disabled = true;
+  var tick = function () {
+    var s = Math.round((Date.now() - t0) / 1000);
+    btn.textContent = "working… " + s + "s (usually 1–2 min — leave this open)";
+  };
+  tick();
+  var iv = setInterval(tick, 1000);
+  var stop = function () { clearInterval(iv); };
+  return promiseFn()
+    .then(function (r) { stop(); return r; })
+    .catch(function (e) { stop(); btn.disabled = false; btn.textContent = baseLabel; throw e; });
+}
+
+/* ---------------- download helpers (spec/54 §2.3) ---------------- */
+
+function triggerDownload(blob, filename) {
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href = url; a.download = filename; document.body.appendChild(a); a.click();
+  setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 0);
+}
+function downloadText(filename, text, mime) {
+  triggerDownload(new Blob([text], { type: mime || "text/plain" }), filename);
+}
+// A small ⬇ download icon-button. onGet returns a Promise resolving to text, or
+// a string, that gets saved as `filename` with the given mime.
+function dlButton(filename, mime, onGet, title) {
+  return el("button", { text: "⬇", title: title || ("Download " + filename),
+    style: "font-size:11px; padding:2px 7px; margin-left:5px;", class: "dlbtn", onclick: function () {
+      Promise.resolve(typeof onGet === "function" ? onGet() : onGet)
+        .then(function (t) { downloadText(filename, t, mime); })
+        .catch(function (e) { showError(e.message); });
+    } }, []);
+}
+// ⬇ for a rendered HTML document served by an endpoint (fetches, saves .html).
+function dlDoc(url, filename) {
+  return dlButton(filename, "text/html", function () {
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error("could not fetch " + filename); return r.text(); });
+  }, "Download " + filename);
+}
+function toCsv(rows, columns) {
+  function esc(v) { v = (v == null ? "" : String(v)); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  return columns.join(",") + "\n" + rows.map(function (r) { return columns.map(function (c) { return esc(r[c]); }).join(","); }).join("\n");
+}
+
+/* ---------------- header / programs ---------------- */
+
+function refreshTop() {
+  return api("/api/programs").then(function (ps) {
+    state.programs = ps; renderPrograms();
+    return api("/api/models");
+  }).then(function (m) {
+    state.models = m;
+    $("spend").textContent = "session $" + m.spent_usd.toFixed(4) + " (" + m.calls + " calls) · lifetime $" + (m.lifetime_usd || 0).toFixed(4) + " (" + (m.lifetime_calls || 0) + " calls)";
+    if (!$("pane-setup").classList.contains("hidden")) renderModels();
+  });
+}
+
+function renderPrograms() {
+  var list = $("proglist"); list.innerHTML = "";
+  state.programs.forEach(function (p) {
+    var name = el("span", { text: p, style: "flex:1; cursor:pointer; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;",
+      onclick: function () { selectProgram(p); } }, []);
+    var menu = el("div", { class: "hidden", style: "margin:4px 0 6px; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:var(--panel,#fff);" }, []);
+    var kebab = el("button", { text: "⋮", title: "Options", class: "kebab",
+      style: "background:none; color:var(--dim); border:none; font-size:16px; padding:0 6px; cursor:pointer;",
+      onclick: function (e) { e.stopPropagation(); menu.classList.toggle("hidden"); if (!menu.classList.contains("hidden")) buildProgMenu(p, menu); } }, []);
+    var row = el("div", { class: "prog" + (p === state.pid ? " sel" : ""), style: "display:flex; align-items:center; gap:4px;" }, [name, kebab]);
+    list.appendChild(row);
+    list.appendChild(menu);
+  });
+}
+
+function buildProgMenu(p, menu) {
+  menu.innerHTML = "";
+  // (a) Download package — direct link (Content-Disposition triggers the save).
+  var dl = el("button", { text: "⬇ Download owner package (incl. transcripts)", style: "display:block; width:100%; text-align:left; font-size:12px; margin:2px 0;",
+    onclick: function () { window.location = "/api/programs/" + encodeURIComponent(p) + "/package"; } }, []);
+  // (a2) Share package — same, but the restricted store is left out entirely.
+  var dls = el("button", { text: "⬇ Download share package (no transcripts)", style: "display:block; width:100%; text-align:left; font-size:12px; margin:2px 0;",
+    onclick: function () { window.location = "/api/programs/" + encodeURIComponent(p) + "/package?share=true"; } }, []);
+  // (b) Rename — inline field.
+  var rn = el("button", { text: "✎ Rename…", style: "display:block; width:100%; text-align:left; font-size:12px; margin:2px 0;" }, []);
+  var rnBox = el("div", { class: "hidden", style: "margin:4px 0;" }, []);
+  var rnInput = el("input", { placeholder: "new name (slug)", style: "width:100%; font-size:12px;" }, []);
+  rnInput.value = p;
+  var rnGo = el("button", { text: "Rename", style: "font-size:11px; margin-top:3px;", onclick: function () {
+    showError("");
+    api("/api/programs/" + encodeURIComponent(p) + "/rename", "POST", { new_id: rnInput.value.trim() })
+      .then(function (r) { var was = (state.pid === p); return refreshTop().then(function () { if (was) selectProgram(r.program_id); }); })
+      .catch(function (e) { showError(e.message); });
+  } }, []);
+  rn.addEventListener("click", function () { rnBox.classList.toggle("hidden"); });
+  rnBox.appendChild(rnInput); rnBox.appendChild(rnGo);
+  // (c) Archive — confirm inline (restorable; never hard-deletes the decision log).
+  var ar = el("button", { text: "🗄 Archive…", style: "display:block; width:100%; text-align:left; font-size:12px; margin:2px 0; color:var(--bad);" }, []);
+  var arBox = el("div", { class: "hidden", style: "margin:4px 0;" }, []);
+  var arGo = el("button", { text: "Confirm archive", style: "font-size:11px; background:var(--bad);", onclick: function () {
+    showError("");
+    api("/api/programs/" + encodeURIComponent(p) + "/archive", "POST")
+      .then(function () { if (state.pid === p) { state.pid = null; showTab("overview"); } return refreshTop(); })
+      .catch(function (e) { showError(e.message); });
+  } }, []);
+  ar.addEventListener("click", function () { arBox.classList.toggle("hidden"); });
+  arBox.appendChild(el("div", { class: "dim", style: "font-size:11px; margin-bottom:3px;", text: "Moves it to Archived (restorable). The decision log is kept." }, []));
+  arBox.appendChild(arGo);
+  menu.appendChild(dl); menu.appendChild(dls); menu.appendChild(rn); menu.appendChild(rnBox); menu.appendChild(ar); menu.appendChild(arBox);
+}
+
+function createProgram() {
+  var name = $("newname").value.trim();
+  if (!name) return;
+  api("/api/programs", "POST", { program_id: name }).then(function () {
+    $("newname").value = ""; showError("");
+    return refreshTop();
+  }).then(function () { selectProgram(name); })
+    .catch(function (e) { showError(e.message); });
+}
+
+function selectProgram(pid) {
+  state.pid = pid; state.complete = false; state.purpose = null;
+  state.disco = freshDisco(); state.discoQa = ""; state.discoResult = null;
+  renderPrograms();
+  $("inputrow").classList.remove("hidden");
+  loadInterview(); loadPurpose();
+  showTab("overview");
+  if (!$("pane-setup").classList.contains("hidden")) renderModels();
+}
+
+/* ---------------- interview ---------------- */
+
+function renderMsgs(chatHistory, thinking) {
+  var box = $("msgs"); box.innerHTML = "";
+  if (!chatHistory.length) {
+    box.appendChild(el("div", { class: "dim", text: "Say hello to start — e.g. “I want to clean up the liquidity regime.” The interviewer takes it from there, one question at a time." }, []));
+  }
+  chatHistory.forEach(function (m) {
+    box.appendChild(el("div", { class: "m " + m.role }, [
+      el("div", { class: "who", text: m.role === "user" ? "you" : "interviewer" }, []),
+      el("span", { text: m.content.replace("[INTERVIEW-COMPLETE]", "").trim() }, [])
+    ]));
+  });
+  if (thinking) box.appendChild(el("div", { class: "dim", text: "interviewer is thinking…" }, []));
+  box.scrollTop = box.scrollHeight;
+}
+
+var chatHistory = [];
+function loadInterview() {
+  api("/api/programs/" + state.pid + "/interview").then(function (h) {
+    chatHistory = h;
+    state.complete = h.some(function (m) { return m.content.indexOf("[INTERVIEW-COMPLETE]") >= 0; });
+    renderMsgs(chatHistory, false);
+  }).catch(function (e) { showError(e.message); });
+}
+
+/* ---- source-discovery interviewer, hosted in the terminal (spec/55) ---- */
+function renderDisco(thinking) {
+  var box = $("msgs"); box.innerHTML = "";
+  var d = state.disco || freshDisco();
+  if (!d.msgs.length) box.appendChild(el("div", { class: "dim", text: "Open a program's Corpus tab to start source discovery." }, []));
+  d.msgs.forEach(function (m) {
+    box.appendChild(el("div", { class: "m " + (m.role === "user" ? "user" : "assistant") }, [
+      el("div", { class: "who", text: m.role === "user" ? "you" : "source discovery" }, []),
+      el("span", { text: m.content }, [])
+    ]));
+  });
+  if (thinking) box.appendChild(el("div", { class: "dim", text: "…" }, []));
+  box.scrollTop = box.scrollHeight;
+}
+function startDiscovery() {
+  if (!state.disco) state.disco = freshDisco();
+  var d = state.disco;
+  if (d.started) { renderDisco(); return; }
+  d.started = true; d.phase = "topic";
+  d.msgs.push({ role: "assistant", content: "I'll help find sources for this corpus. What topic or keywords should I search for? (e.g. “FHLBank advances, membership”) — or type “skip” to work from the purpose statement alone." });
+  renderDisco();
+  // preload the clarifying questions in the background
+  api("/api/programs/" + state.pid + "/discover/questions", "POST", {})
+    .then(function (r) { d.questions = r.questions || []; })
+    .catch(function () { d.questions = []; });
+}
+
+function _askNextOrRun(d) {
+  if (d.questions === null) {   // still loading — wait briefly, then proceed
+    d.msgs.push({ role: "assistant", content: "One moment…" });
+    setTimeout(function () {
+      if (d.questions && d.idx < d.questions.length) { d.msgs.push({ role: "assistant", content: d.questions[d.idx] }); renderDisco(); }
+      else { _runDiscoSearch(d); }
+    }, 700);
+    return;
+  }
+  if (d.idx < d.questions.length) { d.msgs.push({ role: "assistant", content: d.questions[d.idx] }); renderDisco(); }
+  else { _runDiscoSearch(d); }
+}
+
+function _runDiscoSearch(d) {
+  d.phase = "done";
+  state.discoQa = d.qa.join("\n\n");
+  d.msgs.push({ role: "assistant", content: "Searching the eCFR and Federal Register catalogs and asking the model… (verifying each citation against the live catalog)" });
+  renderDisco(true);
+  api("/api/programs/" + state.pid + "/discover", "POST", { terms: d.terms || "", qa: state.discoQa }).then(function (r) {
+    state.discoResult = r;
+    var c = r.counts || {};
+    d.msgs.push({ role: "assistant", content: "Found " + (c.queued || 0) + " candidate" + (c.queued === 1 ? "" : "s") + " (" + (c.verified || 0) + " verified). Review and accept them in the worksheet above ↑. Type another topic to search again." });
+    renderDisco();
+    if ($("tab-corpus").className === "on") renderCorpus();
+  }).catch(function (e) {
+    d.msgs.push({ role: "assistant", content: "Search failed: " + e.message });
+    renderDisco();
+  });
+}
+
+function sendDiscovery(text) {
+  var d = state.disco; $("msgbox").value = "";
+  d.msgs.push({ role: "user", content: text });
+  var low = text.toLowerCase();
+  if (d.phase === "topic") {
+    d.terms = (low === "skip") ? "" : text;
+    d.phase = "questions"; d.idx = 0;
+    renderDisco(); _askNextOrRun(d);
+  } else if (d.phase === "questions") {
+    if (low === "skip") { renderDisco(); _runDiscoSearch(d); }
+    else {
+      if (d.questions && d.idx < d.questions.length) { d.qa.push("Q: " + d.questions[d.idx] + "\nA: " + text); d.idx++; }
+      renderDisco(); _askNextOrRun(d);
+    }
+  } else {   // done → treat a new message as a fresh topic and search again
+    d.terms = (low === "skip") ? "" : text;
+    renderDisco(); _runDiscoSearch(d);
+  }
+}
+
+function send() {
+  var box = $("msgbox"); var text = box.value.trim();
+  if (!text || state.busy || !state.pid) return;
+  if (state.termMode === "discovery") { return sendDiscovery(text); }
+  state.busy = true; box.value = ""; showError("");
+  chatHistory.push({ role: "user", content: text });
+  renderMsgs(chatHistory, true);
+  api("/api/programs/" + state.pid + "/interview", "POST", { message: text }).then(function (r) {
+    chatHistory.push({ role: "assistant", content: r.reply });
+    if (r.complete) state.complete = true;
+    state.busy = false;
+    renderMsgs(chatHistory, false);
+    refreshTop();
+  }).catch(function (e) {
+    state.busy = false; renderMsgs(chatHistory, false); showError(e.message);
+  });
+}
+
+/* ---------------- purpose / ratify ---------------- */
+
+function loadPurpose() {
+  api("/api/programs/" + state.pid + "/purpose").then(function (doc) {
+    state.purpose = doc; renderPurpose();
+  }).catch(function () { state.purpose = null; renderPurpose(); });
+}
+
+function renderPurpose() {
+  var pane = $("pane-purpose"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program first." }, [])); return; }
+  var doc = state.purpose;
+  var synthBtn = el("button", {
+    text: doc ? "Re-synthesize draft" : "Synthesize Purpose Statement",
+    onclick: function () {
+      synthBtn.disabled = true; synthBtn.textContent = "Synthesizing…"; showError("");
+      api("/api/programs/" + state.pid + "/synthesize", "POST", {}).then(function (r) {
+        state.purpose = r.purpose_statement; renderPurpose(); refreshTop();
+      }).catch(function (e) { showError(e.message); renderPurpose(); });
+    }
+  }, []);
+  if (!doc) {
+    pane.appendChild(el("p", {}, [synthBtn]));
+    pane.appendChild(el("div", { class: "dim", text: "No Purpose Statement yet. Finish the interview, then synthesize." }, []));
+    return;
+  }
+  var status = doc.status || "draft";
+  var blocking = (doc.open_items || []).filter(function (o) { return o.blocking; }).length;
+
+  // Status header card (spec/54 §2.1): the statement + its status, up top.
+  var ratified = status === "ratified";
+  var scope = (((doc.synthesis || {}).scope_sentence || {}).text) || "(scope not yet synthesized)";
+  var mode = (((doc.synthesis || {}).recommended_mode || {}).mode) || "?";
+  var rb = (doc.ratification || {}).ratified_by || {};
+  var amends = doc.amendments || [];
+  var lastAm = amends.length ? amends[amends.length - 1] : null;
+  var meta = ratified
+    ? (mode + " mode · ratified by " + (rb.name || "?") + ((doc.ratification || {}).timestamp ? " · " + String(doc.ratification.timestamp).slice(0, 10) : "")
+       + (lastAm ? " · v" + doc.version + ": scope amended (" + lastAm.amendment_id + ") by " + ((lastAm.amended_by || {}).name || "?") + " · " + String(lastAm.timestamp || "").slice(0, 10) : ""))
+    : (mode + " mode · " + (doc.open_items || []).length + " open items (" + blocking + " blocking)");
+  var card = el("div", { style: "border:1px solid " + (ratified ? "var(--ok)" : "var(--warn)") + "; border-radius:8px; padding:11px 13px; margin-bottom:12px;" }, [
+    el("div", { style: "display:flex; align-items:center; justify-content:space-between;" }, [
+      el("b", { style: "font-size:14px;", text: "Purpose Statement" }, []),
+      el("span", { class: "badge " + (ratified ? "ratified" : "awaiting"), text: ratified ? "RATIFIED" : "AWAITING RATIFICATION" }, [])
+    ]),
+    el("div", { style: "margin-top:6px; font-size:13px;", text: scope }, []),
+    el("div", { class: "dim", style: "font-size:11.5px; margin-top:5px;", text: meta }, []),
+    el("div", { style: "margin-top:7px;" }, [
+      dlButton(state.pid + "-purpose-statement.json", "application/json",
+               function () { return JSON.stringify(doc, null, 2); }, "Download the Purpose Statement")
+    ])
+  ]);
+  pane.appendChild(card);
+  if (ratified) {
+    // ⚖ Scope amendment: a logged, versioned decision (prior version kept), only before corpus freeze.
+    var amForm = el("div", { class: "hidden", style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin:6px 0 10px;" }, []);
+    var amScope = el("textarea", { rows: "5" }, []); amScope.value = scope;
+    var amRat = el("textarea", { rows: "2", placeholder: "Rationale (required; goes to the Decision Log)" }, []);
+    var amBasis = el("input", { placeholder: "Basis / authority (optional) — e.g. email from the Principal's representative, date", style: "margin-top:5px;" }, []);
+    var amWho = el("input", { placeholder: "Your name (Program Owner)", style: "margin-top:5px;" }, []);
+    var amGo = el("button", { text: "Record scope amendment ⚖", style: "margin-top:6px;", onclick: function () {
+      showError(""); amGo.disabled = true;
+      api("/api/programs/" + state.pid + "/purpose/amend-scope", "POST",
+          { name: amWho.value.trim(), role: "Program Owner", new_scope: amScope.value.trim(),
+            rationale: amRat.value.trim(), basis: amBasis.value.trim() ? [amBasis.value.trim()] : [] })
+        .then(function (updated) { state.purpose = updated; renderPurpose(); refreshTop(); })
+        .catch(function (e) { showError(e.message); amGo.disabled = false; });
+    } }, []);
+    amForm.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-bottom:5px;",
+      text: "Edit the scope sentence below. The current version is kept, the statement moves to the next version, and the change is logged. Only possible before the corpus is frozen." }, []));
+    amForm.appendChild(amScope); amForm.appendChild(amRat); amForm.appendChild(amBasis); amForm.appendChild(amWho);
+    amForm.appendChild(el("div", {}, [amGo]));
+    pane.appendChild(el("div", { style: "margin:2px 0 12px; display:flex; gap:8px;" }, [
+      el("button", { text: "Next: build the Corpus →", onclick: function () { showTab("corpus"); } }, []),
+      el("button", { text: "Amend scope… ⚖", onclick: function () { amForm.classList.toggle("hidden"); } }, [])
+    ]));
+    pane.appendChild(amForm);
+  }
+  pane.appendChild(el("p", {}, [synthBtn]));
+
+  // Open items, readable, with the ⚖ resolve flow (each resolution is logged).
+  (doc.open_items || []).forEach(function (item) {
+    var row = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 11px; margin-bottom:8px;" }, []);
+    var head = el("div", {}, [
+      el("span", { class: "badge " + (item.blocking ? "awaiting" : "ratified"), text: item.blocking ? "BLOCKING" : (item.resolution ? "resolved" : "open") }, []),
+      el("b", { text: "  " + (item.item_id || "") + "  " }, []),
+      el("span", { class: "dim", text: "(" + (item.owner || "unowned") + ")" }, [])
+    ]);
+    row.appendChild(head);
+    row.appendChild(el("div", { text: item.description || "", style: "margin:5px 0 0; font-size:12.5px;" }, []));
+    if (item.resolution) {
+      row.appendChild(el("div", { class: "dim", style: "margin-top:4px; font-size:11.5px;",
+        text: "✓ resolved by " + item.resolution.by + " (" + item.resolution.role + ") — " + item.resolution.rationale }, []));
+    } else if (status !== "ratified" && item.blocking) {
+      var form = el("div", { class: "hidden", style: "margin-top:6px;" }, []);
+      var rat = el("textarea", { rows: "2", placeholder: "Rationale for resolving this item (required; goes to the Decision Log)" }, []);
+      var who = el("input", { placeholder: "Your name", style: "margin-top:5px;" }, []);
+      var confirm = el("button", { text: "Confirm resolution ⚖", style: "margin-top:5px;", onclick: function () {
+        showError("");
+        api("/api/programs/" + state.pid + "/open-items/" + item.item_id + "/resolve", "POST",
+            { name: who.value.trim(), role: item.owner || "Program Owner", rationale: rat.value.trim() })
+          .then(function (updated) { state.purpose = updated; renderPurpose(); })
+          .catch(function (e) { showError(e.message); });
+      } }, []);
+      form.appendChild(rat); form.appendChild(who); form.appendChild(confirm);
+      var toggle = el("button", { text: "Resolve…", style: "margin-top:6px;", onclick: function () {
+        form.classList.toggle("hidden");
+      } }, []);
+      row.appendChild(toggle); row.appendChild(form);
+    }
+    pane.appendChild(row);
+  });
+
+  var pre = el("pre", { text: JSON.stringify(doc, null, 2) }, []);
+  pane.appendChild(pre);
+  if (status !== "ratified") {
+    var name = el("input", {}, []);
+    var rat = el("textarea", { rows: "2" }, []);
+    var btn = el("button", {
+      text: "Ratify", onclick: function () {
+        showError("");
+        api("/api/programs/" + state.pid + "/ratify", "POST",
+          { name: name.value.trim(), role: "Program Owner", rationale: rat.value.trim() }
+        ).then(function (r) { state.purpose = r; renderPurpose(); })
+         .catch(function (e) { showError(e.message); });
+      }
+    }, []);
+    if (blocking > 0) { btn.disabled = true; }
+    pane.appendChild(el("label", { text: "Your name (Program Owner ⚖)" }, []));
+    pane.appendChild(name);
+    pane.appendChild(el("label", { text: "Rationale (required — goes to the Decision Log)" }, []));
+    pane.appendChild(rat);
+    var p = el("p", {}, [btn]);
+    if (blocking > 0) p.appendChild(el("span", { class: "dim", text: "  blocked — resolve the BLOCKING items above first" }, []));
+    pane.appendChild(p);
+  }
+}
+
+/* ---------------- models tab ---------------- */
+
+// Phase-grouped dials (spec/54 follow-on). Plumbing/eval tasks omitted → hidden.
+var MODEL_GROUPS = [
+  { title: "Purpose", tasks: ["intake_interview", "purpose_synthesis", "mandate_synthesis"] },
+  { title: "Corpus & discovery", tasks: ["source_discovery", "discovery_questions", "second_census"] },
+  { title: "Distillation", tasks: ["distill_extract", "defect_detect", "blueprint_summary", "field_map", "field_extract", "field_match"] },
+  { title: "Refactor", tasks: ["operation_propose", "effect_classify_assist"] },
+  { title: "Redesign", tasks: ["misalign_detect", "redesign_propose", "target_summary"] }
+];
+var TASK_LABELS = {
+  intake_interview: "Purpose interviewer", purpose_synthesis: "Purpose statement synthesis",
+  mandate_synthesis: "Mandate synthesis", source_discovery: "Source-discovery agent",
+  discovery_questions: "Source-discovery interviewer", second_census: "Independent second census",
+  distill_extract: "Blueprint extraction", defect_detect: "Defect detection",
+  blueprint_summary: "Blueprint summary (advisory)", operation_propose: "Refactor proposals",
+  effect_classify_assist: "Effect classifier (independent)", misalign_detect: "Misalignment detection",
+  redesign_propose: "Redesign proposals", target_summary: "Target-blueprint summary (advisory)",
+  field_map: "Field register: sheet mapping", field_extract: "Field register: text reading", field_match: "Field comparison"
+};
+var PRESET_LABELS = { recommended: "Recommended", cost: "Cost-optimized", open: "Open-weight-first", lab: "Lab-first", custom: "Customized" };
+var LAB_LABELS = { anthropic: "Anthropic", openai: "OpenAI", google: "Gemini" };
+
+var PRESET_LIST = [
+  { id: "recommended", blurb: "Curated defaults — strong models for the reasoning, cheap for the mechanical steps, independence built in." },
+  { id: "cost", blurb: "The cheapest capable model per task." },
+  { id: "open", blurb: "Prefer the open models (Nemotron / Kimi / Qwen) where capable and policy-eligible." },
+  { id: "lab", blurb: "One house everywhere it's allowed; the independence checks stay on a different house by rule." }
+];
+
+function reloadModels() {
+  if (!state.pid || !state.models) { renderModels(); return Promise.resolve(); }
+  return api("/api/models").then(function (m) { state.models = m; renderModels(); });
+}
+
+function renderModels() {
+  var pane = $("pane-setup"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program to set its model policy." }, [])); return; }
+  if (!state.models) { pane.appendChild(el("div", { class: "dim", text: "loading…" }, [])); return; }
+  api("/api/programs/" + state.pid + "/policy").then(function (pol) { drawPolicy(pane, pol); })
+    .catch(function (e) { pane.appendChild(el("div", { class: "err", text: e.message }, [])); });
+}
+
+function applyProgramPreset(preset, lab) {
+  showError("");
+  api("/api/programs/" + state.pid + "/policy", "POST", { preset: preset, lab: lab || null })
+    .then(function (r) { window._presetNotes = r.notes || []; renderModels(); })
+    .catch(function (e) { showError(e.message); });
+}
+
+function drawPolicy(pane, pol) {
+  pane.innerHTML = "";
+  var tasks = state.models.tasks, ov = pol.overrides || {};
+  var allModels = {};
+  Object.keys(tasks).forEach(function (t) { allModels[tasks[t].default_model] = true; });
+  Object.keys(ov).forEach(function (t) { allModels[ov[t]] = true; });
+  (state.models.catalog || []).forEach(function (m) { allModels[m] = true; });
+  var locked = pol.status === "ratified";
+
+  pane.appendChild(el("div", { style: "display:flex; align-items:center; justify-content:space-between; margin-bottom:2px;" }, [
+    el("span", { style: "font-weight:600;", text: "Model policy — " + state.pid }, []),
+    el("span", { class: "badge " + (locked ? "ratified" : "awaiting"), text: locked ? "LOCKED" : "PROVISIONAL" }, [])
+  ]));
+  pane.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-bottom:8px;",
+    text: locked
+      ? "This program's model choices are a ratified decision — which model runs is now a record, not a live control. Re-open to change them."
+      : "Choose the models for this program, then lock them. Locking makes it a ratified decision, and it's required before you can freeze the corpus." }, []));
+  (window._presetNotes || []).forEach(function (n) {
+    pane.appendChild(el("div", { class: "dim", style: "font-size:11.5px;", text: "• " + n }, []));
+  });
+  pane.appendChild(el("div", { style: "font-size:12.5px; margin:8px 0 6px;" }, [
+    el("b", { text: "Strategy: " }, []),
+    el("span", { text: (PRESET_LABELS[pol.preset] || pol.preset) + (pol.lab ? " · " + (LAB_LABELS[pol.lab] || pol.lab) : "") }, [])
+  ]));
+
+  if (!locked) {
+    var labSub = el("div", { class: (pol.preset === "lab" ? "" : "hidden"), style: "margin-top:7px;" }, [
+      el("span", { class: "dim", style: "font-size:12px; margin-right:6px;", text: "Lab-first — pick a house:" }, [])
+    ]);
+    var row = el("div", { style: "display:flex; flex-wrap:wrap; gap:7px; align-items:center;" }, []);
+    PRESET_LIST.forEach(function (p) {
+      var on = pol.preset === p.id;
+      row.appendChild(el("button", { text: PRESET_LABELS[p.id], title: p.blurb,
+        style: "font-size:12.5px;" + (on ? "" : " background:var(--panel); color:var(--text); border:1px solid var(--line);"),
+        onclick: function () { if (p.id === "lab") { labSub.classList.remove("hidden"); return; } applyProgramPreset(p.id, null); } }, []));
+    });
+    pane.appendChild(row);
+    ["anthropic", "openai", "google"].forEach(function (lab) {
+      var on = pol.preset === "lab" && pol.lab === lab;
+      labSub.appendChild(el("button", { text: LAB_LABELS[lab],
+        style: "font-size:12px; margin-right:5px;" + (on ? "" : " background:var(--panel); color:var(--text); border:1px solid var(--line);"),
+        onclick: function () { applyProgramPreset("lab", lab); } }, []));
+    });
+    pane.appendChild(labSub);
+  }
+
+  function taskRow(tid) {
+    var t = tasks[tid]; if (!t) return null;
+    var overridden = !!ov[tid];
+    var sel = el("select", { disabled: locked, onchange: function () {
+      var v = sel.value === "__default__" ? null : sel.value;
+      api("/api/programs/" + state.pid + "/policy/override", "POST", { task_id: tid, model: v })
+        .then(function () { showError(""); renderModels(); })
+        .catch(function (e) { showError(e.message); });
+    } }, []);
+    sel.appendChild(el("option", { value: "__default__", text: "default: " + t.default_model }, []));
+    Object.keys(allModels).forEach(function (m) { if (m !== t.default_model) sel.appendChild(el("option", { value: m, text: m }, [])); });
+    sel.value = overridden ? ov[tid] : "__default__";
+    var tags = (t.sensitive ? "privacy-eligible only · " : "") + (t.must_differ_family_from.length ? "independence-locked · " : "") + (overridden ? "set by policy" : "default");
+    return el("tr", {}, [
+      el("td", {}, [el("b", { text: TASK_LABELS[tid] || tid }, []), el("div", { class: "dim", style: "font-size:11px;", text: tags }, [])]),
+      el("td", {}, [sel])
+    ]);
+  }
+  // Same-maker independence opt-in (shown only where the install permits it,
+  // or where this policy already uses it). Counts only once the policy is locked.
+  var indCfg = state.models.independence || {}, relaxed = pol.independence === "different_model";
+  if (indCfg.allow_same_maker || relaxed) {
+    pane.appendChild(el("div", { style: "font-size:12.5px; margin:10px 0 3px;" }, [el("b", { text: "Independent checks" }, [])]));
+    var indText = locked
+      ? (relaxed ? "May use a different model from the same maker. Basis: " + (pol.independence_basis || indCfg.reason || "") + "."
+                 : "Run on a model from a different maker than the work they check.")
+      : (!indCfg.allow_same_maker
+          ? "This policy allows same-maker checks, but this installation no longer permits that. Switch back to Different maker before locking."
+          : "Some checks must use a model from a different maker than the work they check. This installation can only reach one maker's models, so you may allow a different model from the same maker instead (the administrator's reason: \u201c" + (indCfg.reason || "") + "\u201d). That is a weaker check; it takes effect only when you lock the policy and is recorded in the Decision Log.");
+    pane.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-bottom:5px;", text: indText }, []));
+    if (!locked) {
+      var indRow = el("div", { style: "display:flex; gap:7px;" }, []);
+      [["different_maker", "Different maker (default)"], ["different_model", "Different model, same maker allowed"]].forEach(function (o) {
+        if (o[0] === "different_model" && !indCfg.allow_same_maker) return;
+        var on = (pol.independence || "different_maker") === o[0];
+        indRow.appendChild(el("button", { text: o[1],
+          style: "font-size:12px;" + (on ? "" : " background:var(--panel); color:var(--text); border:1px solid var(--line);"),
+          onclick: function () {
+            showError("");
+            api("/api/programs/" + state.pid + "/policy/independence", "POST", { mode: o[0] })
+              .then(function (r) { window._presetNotes = r.notes || []; renderModels(); })
+              .catch(function (e) { showError(e.message); });
+          } }, []));
+      });
+      pane.appendChild(indRow);
+    }
+  }
+  var dialsWrap = el("div", { class: "hidden", style: "margin-top:4px;" }, []);
+  var dlabel = locked ? "See the locked per-task models" : "Fine-tune individual dials";
+  var dialsToggle = el("button", { text: "▸ " + dlabel,
+    style: "background:none; border:none; color:var(--dim); cursor:pointer; font-size:12px; padding:2px 0; display:block; margin-top:8px;",
+    onclick: function () { var h = dialsWrap.classList.toggle("hidden"); dialsToggle.textContent = (h ? "▸ " : "▾ ") + dlabel; } }, []);
+  pane.appendChild(dialsToggle); pane.appendChild(dialsWrap);
+  MODEL_GROUPS.forEach(function (g) {
+    var rows = g.tasks.map(taskRow).filter(Boolean);
+    if (!rows.length) return;
+    dialsWrap.appendChild(el("div", { style: "font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--dim); margin:12px 0 2px;", text: g.title }, []));
+    var table = el("table", {}, []);
+    rows.forEach(function (r) { table.appendChild(r); });
+    dialsWrap.appendChild(table);
+  });
+
+  pane.appendChild(el("div", { style: "border-top:1px solid var(--line); margin:12px 0;" }, []));
+  if (!locked) {
+    var who = el("input", { placeholder: "Your name (Program Owner ⚖)", style: "margin-bottom:4px;" }, []);
+    var why = el("textarea", { rows: "2", placeholder: "Rationale (required — goes to the Decision Log)" }, []);
+    var lock = el("button", { text: "Lock model policy ⚖", style: "margin-top:5px;", onclick: function () {
+      showError("");
+      api("/api/programs/" + state.pid + "/policy/ratify", "POST", { name: who.value.trim(), role: "Program Owner", rationale: why.value.trim() })
+        .then(function () { window._presetNotes = []; return refreshTop(); }).then(renderModels)
+        .catch(function (e) { showError(e.message); });
+    } }, []);
+    pane.appendChild(who); pane.appendChild(why); pane.appendChild(el("div", {}, [lock]));
+  } else {
+    pane.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-bottom:5px;",
+      text: "Locked by " + ((pol.ratified_by || {}).name || "?") + (pol.ratified_at ? " · " + String(pol.ratified_at).slice(0, 10) : "") + ". " + (pol.rationale || "") }, []));
+    var who2 = el("input", { placeholder: "Your name (Program Owner ⚖)", style: "margin-bottom:4px;" }, []);
+    var why2 = el("textarea", { rows: "2", placeholder: "Why re-open? (required — goes to the Decision Log)" }, []);
+    var reopen = el("button", { text: "Re-open policy", style: "margin-top:5px; background:var(--panel); color:var(--text); border:1px solid var(--line);", onclick: function () {
+      showError("");
+      api("/api/programs/" + state.pid + "/policy/reopen", "POST", { name: who2.value.trim(), role: "Program Owner", rationale: why2.value.trim() })
+        .then(renderModels).catch(function (e) { showError(e.message); });
+    } }, []);
+    pane.appendChild(who2); pane.appendChild(why2); pane.appendChild(el("div", {}, [reopen]));
+  }
+}
+
+/* ---------------- corpus tab (P1: import → freeze) ---------------- */
+
+function discoverPanel() {
+  var terms = el("input", { placeholder: "topic / keywords — e.g. FHLBank advances, membership, collateral", style: "width:100%; margin:4px 0;" }, []);
+  var out = el("div", { style: "margin-top:8px;" }, []);
+
+  // The clarifying mini-interview now happens in the terminal below (spec/55):
+  // its answers are collected in state.discoQa and folded into the search here.
+  var qaHint = el("div", { class: "dim", style: "font-size:11.5px; margin:2px 0 4px;" }, []);
+  function refreshQaHint() {
+    qaHint.textContent = (state.discoQa && state.discoQa.trim())
+      ? "✓ Using your answers from the source-discovery interviewer to sharpen the search."
+      : "Tell the source-discovery interviewer in the terminal below a topic and it will search for you — results appear here. Or search directly:";
+  }
+  refreshQaHint();
+
+  var run = el("button", { text: "🔎 Search now", style: "margin-top:2px;", onclick: function () {
+    showError(""); run.disabled = true;
+    out.innerHTML = "";
+    out.appendChild(el("div", { class: "dim", style: "font-size:12px;", text: "Searching the eCFR and Federal Register catalogs and asking the model… (verifying citations against the live catalog)" }, []));
+    api("/api/programs/" + state.pid + "/discover", "POST", { terms: terms.value.trim(), qa: state.discoQa || "" })
+      .then(function (r) { run.disabled = false; state.discoResult = r; renderQueue(r); })
+      .catch(function (e) { run.disabled = false; out.innerHTML = ""; showError(e.message); });
+  } }, []);
+
+  function renderQueue(r) {
+    out.innerHTML = "";
+    var c = r.counts || {};
+    out.appendChild(el("div", { style: "font-size:12.5px; margin-bottom:4px;" }, [
+      el("b", { text: (c.queued || 0) + " candidate" + (c.queued === 1 ? "" : "s") }, []),
+      el("span", { class: "dim", text: "  " + (c.verified || 0) + " verified · " + (c.catalog || 0) + " from catalogs · " + (c.model || 0) + " model-proposed" }, [])
+    ]));
+    (r.notes || []).forEach(function (n) {
+      out.appendChild(el("div", { class: "dim", style: "font-size:11px; margin:2px 0;", text: "• " + n }, []));
+    });
+    if (!(r.candidates || []).length) {
+      out.appendChild(el("div", { class: "dim", style: "font-size:12px; margin-top:6px;", text: "No candidates. Try broader or different keywords." }, []));
+      return;
+    }
+    r.candidates.forEach(function (cand) {
+      var vbadge = cand.verified
+        ? el("span", { class: "badge ratified", text: "✓ verified", title: cand.verify_note }, [])
+        : el("span", { class: "badge awaiting", text: "unverified", title: cand.verify_note }, []);
+      var msg = el("span", { class: "dim", style: "font-size:11px; margin-left:6px;" }, []);
+      var add = el("button", { text: "Add to corpus", style: "font-size:11px; padding:3px 9px;", onclick: function () {
+        showError(""); add.disabled = true; dismiss.disabled = true;
+        api("/api/programs/" + state.pid + "/manifest/items", "POST", {
+          item_id: cand.proposed_item_id, title: cand.title, issuer: cand.issuer,
+          family: cand.family, locator: cand.locator, status: cand.status,
+          evidence_role: cand.evidence_role || null, url: cand.url || null
+        }).then(function () {
+          msg.textContent = "✓ added"; card.style.opacity = "0.55";
+          drawManifestRows();  // reflect it in the table below without wiping the queue
+        }).catch(function (e) { add.disabled = false; dismiss.disabled = false; showError(e.message); });
+      } }, []);
+      var dismiss = el("button", { text: "Dismiss", style: "font-size:11px; padding:3px 9px; margin-left:5px; background:var(--dim,#888);", onclick: function () {
+        card.parentNode.removeChild(card);
+      } }, []);
+      var card = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:8px 11px; margin-top:7px;" }, [
+        el("div", {}, [vbadge, el("span", { style: "font-weight:600; margin-left:6px;", text: cand.title }, [])]),
+        el("div", { class: "dim", style: "font-size:11.5px; margin-top:2px;", text: cand.locator + "  ·  " + cand.issuer + "  ·  " + cand.family + "  ·  " + cand.origin }, []),
+        el("div", { class: "dim", style: "font-size:11.5px; margin-top:2px; font-style:italic;", text: cand.rationale || "" }, []),
+        el("div", { style: "margin-top:5px;" }, [add, dismiss, msg])
+      ]);
+      out.appendChild(card);
+    });
+  }
+
+  var panel = el("div", { style: "border:1px solid var(--accent-doc,#2b8a8a); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+    el("b", { text: "Discover sources" }, []),
+    el("div", { class: "dim", style: "font-size:11.5px; margin:3px 0 4px;",
+      text: "These are suggestions. Nothing here is in your corpus until you add it — you decide what belongs. The tool proposes candidates from the eCFR and Federal Register catalogs plus model recall, and verifies each citation against the live catalog." }, []),
+    qaHint, terms, el("div", { style: "margin-top:4px;" }, [run]), out
+  ]);
+  if (state.discoResult) renderQueue(state.discoResult);   // persist results across re-renders
+  return panel;
+}
+
+function drawManifestRows() {
+  // Best-effort refresh of the manifest table after an in-place add, without
+  // re-rendering the whole Corpus tab (which would wipe an open discovery queue).
+  if (window._redrawCorpusRows) { try { window._redrawCorpusRows(); } catch (e) {} }
+}
+
+function corpusAddForm() {
+  function inp(ph) { return el("input", { placeholder: ph, style: "margin:2px 0;" }, []); }
+  var iid = inp("id — short slug, e.g. 12-cfr-1266"), title = inp("title"),
+      issuer = inp("issuer — e.g. FHFA, Congress, OCC"),
+      locator = inp("citation / locator — e.g. 12 CFR 1266  or  12 U.S.C. 1430"),
+      url = inp("source URL (optional; helps the fetcher)");
+  var fam = el("input", { placeholder: "family — e.g. regulation, statute, guidance", list: "famlist", style: "margin:2px 0;" }, []);
+  var famlist = el("datalist", { id: "famlist" }, ["statute", "regulation", "guidance", "exam_manual",
+    "reporting_instruction", "enforcement_index", "sro_rule_guidance", "reform_proposal",
+    "operational_spec", "policy_report"].map(function (x) { var o = el("option", {}, []); o.value = x; return o; }));
+  var status = el("select", {}, ["live", "proposed", "superseded", "rescinded", "stayed", "vacated"]
+    .map(function (x) { var o = el("option", { text: x }, []); o.value = x; return o; }));
+  var role = el("select", {}, [["", "evidence role (optional)"], ["binding_authority", "binding authority"],
+    ["authoritative_interpretation", "authoritative interpretation"], ["nonbinding_guidance", "nonbinding guidance"],
+    ["enforcement_evidence", "enforcement evidence (evidence only)"], ["reform_proposal", "reform proposal (never current law)"]]
+    .map(function (p) { var o = el("option", { text: p[1] }, []); o.value = p[0]; return o; }));
+  var add = el("button", { text: "Add source", style: "margin-top:4px;", onclick: function () {
+    showError(""); add.disabled = true;
+    api("/api/programs/" + state.pid + "/manifest/items", "POST", {
+      item_id: iid.value.trim(), title: title.value.trim(), issuer: issuer.value.trim(),
+      family: fam.value.trim(), locator: locator.value.trim(), status: status.value,
+      evidence_role: role.value || null, url: url.value.trim() || null
+    }).then(function () { renderCorpus(); })
+      .catch(function (e) { showError(e.message); add.disabled = false; });
+  } }, []);
+  return el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+    el("b", { text: "Add a source rule" }, []),
+    el("div", { class: "dim", style: "font-size:11.5px; margin:3px 0 6px;",
+      text: "Build the corpus one instrument at a time. The locator (a CFR/USC citation, or the source URL) is what the fetcher uses to pull the text." }, []),
+    iid, title, issuer, fam, locator,
+    el("div", { style: "display:flex; gap:6px;" }, [status, role]),
+    url, famlist, el("div", {}, [add])
+  ]);
+}
+
+function uploadSourceForm() {
+  function inp(ph) { return el("input", { placeholder: ph, style: "margin:2px 0;" }, []); }
+  var title = inp("title"), issuer = inp("issuer — e.g. FCA, Central Bank, Congress"),
+      locator = inp("citation / locator (optional) — e.g. Circular 12/2026");
+  var fam = el("input", { placeholder: "family — e.g. guidance, regulation, statute", list: "famlist", style: "margin:2px 0;" }, []);
+  var fileIn = el("input", { type: "file", style: "margin:4px 0;" }, []);
+  var add = el("button", { text: "Add source from document", style: "margin-top:4px;", onclick: function () {
+    if (!fileIn.files || !fileIn.files[0]) { showError("Choose a document to upload first."); return; }
+    if (!title.value.trim() || !issuer.value.trim() || !fam.value.trim()) { showError("Title, issuer, and family are required."); return; }
+    showError(""); add.disabled = true;
+    var fd = new FormData();
+    fd.append("title", title.value.trim()); fd.append("issuer", issuer.value.trim());
+    fd.append("family", fam.value.trim()); fd.append("locator", locator.value.trim());
+    fd.append("file", fileIn.files[0]);
+    apiUpload("/api/programs/" + state.pid + "/discover/upload", fd)
+      .then(function () { renderCorpus(); })
+      .catch(function (e) { showError(e.message); add.disabled = false; });
+  } }, []);
+  return el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+    el("b", { text: "Add a source from a document" }, []),
+    el("div", { class: "dim", style: "font-size:11.5px; margin:3px 0 6px;",
+      text: "For an in-scope source that isn't retrievable by URL — upload its PDF, Word (.docx), Excel (.xlsx), HTML, or text file. Its text enters the corpus and the manifest records the document's SHA-256 for provenance." }, []),
+    title, issuer, fam, locator, fileIn, el("div", {}, [add])
+  ]);
+}
+
+function renderCorpus() {
+  var pane = $("pane-corpus"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program first." }, [])); return; }
+  api("/api/programs/" + state.pid + "/manifest").then(function (m) {
+    if (m.frozen) {
+      pane.appendChild(el("div", { style: "border:1px solid var(--ok); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+        el("span", { class: "badge ratified", text: "FROZEN" }, []),
+        el("span", { text: "  " + m.items.length + " items · " + (m.frozen_at || "").slice(0, 19) }, []),
+        el("button", { text: "⬇ Corpus Manifest (Word)", title: "Download every source with its citation, URL, how its text was obtained and its SHA-256 fingerprint",
+          style: "font-size:11px; padding:2px 8px; margin-left:8px;", onclick: function () {
+            window.location = "/api/programs/" + encodeURIComponent(state.pid) + "/corpus/manifest.docx"; } }, []),
+        el("div", { class: "dim", style: "font-size:11px; word-break:break-all; margin-top:4px;", text: m.content_hash }, [])
+      ]));
+      // Acquisition panel (M3.1): fetch texts against the pinned corpus
+      var acqBox = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, []);
+      pane.appendChild(acqBox);
+      function drawAcq() {
+        api("/api/programs/" + state.pid + "/corpus/status").then(function (s) {
+          acqBox.innerHTML = "";
+          var c = s.counts;
+          acqBox.appendChild(el("div", {}, [
+            el("b", { text: "Texts" }, []),
+            el("span", { class: "dim", text: "  " + c.fetched + " fetched · " + c.pending + " pending · " + c.error + " errors" + ((c.excluded || 0) ? " · " + c.excluded + " set aside" : "") + " · snapshot " + s.snapshot_date }, [])
+          ]));
+          if (c.pending > 0 || c.error > 0) {
+            var retry = c.pending === 0;  // only errors remain -> retry mode
+            var prog = el("div", { class: "dim", style: "font-size:12px; margin-top:4px;" }, []);
+            var btn = el("button", { text: retry ? "Retry errored fetches" : "Acquire texts", style: "margin-top:6px;", onclick: function () {
+              btn.disabled = true;
+              function step() {
+                prog.textContent = "fetching…";
+                api("/api/programs/" + state.pid + "/corpus/acquire", "POST", { limit: 6, retry_errors: retry })
+                  .then(function (r) {
+                    prog.textContent = r.counts.fetched + " fetched, " + r.counts.pending + " pending, " + r.counts.error + " errors";
+                    if (r.processed > 0 && r.counts.pending > 0) { step(); } else { drawAcq(); }
+                  })
+                  .catch(function (e) { showError(e.message); btn.disabled = false; });
+              }
+              step();
+            } }, []);
+            acqBox.appendChild(btn); acqBox.appendChild(prog);
+          }
+          if (c.pending === 0 && c.fetched > 0) {
+            acqBox.appendChild(el("div", { style: "margin-top:8px;" }, [
+              el("button", { text: "Next: Derived Blueprint →", onclick: function () { showTab("blueprint"); } }, [])
+            ]));
+          }
+          var errs = Object.keys(s.items).filter(function (k) { return s.items[k].status === "error"; });
+          if (errs.length) {
+            acqBox.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:9px; margin-bottom:1px;",
+              text: "Errored sources — supply/correct a URL and retry, or set the source aside (a logged choice that drops it from the required set without changing the frozen corpus):" }, []));
+          }
+          errs.forEach(function (k) {
+            var item = (m.items || []).filter(function (i) { return i.item_id === k; })[0] || {};
+            var lastErr = (s.items[k].errors || []).slice(-1)[0] || "";
+            var inp = el("input", { placeholder: "source URL — e.g. https://www.legislation.gov.uk/…", style: "flex:1; font-size:11.5px;" }, []);
+            if (item.url) inp.value = item.url;
+            var save = el("button", { text: "Save & retry", style: "font-size:11px; padding:3px 9px;", onclick: function () {
+              var url = inp.value.trim(); if (!url) { showError("Enter a source URL first."); return; }
+              save.disabled = true; showError("");
+              api("/api/programs/" + state.pid + "/corpus/url-override", "POST", { item_id: k, url: url })
+                .then(function () { return api("/api/programs/" + state.pid + "/corpus/acquire", "POST", { limit: 3, retry_errors: true }); })
+                .then(function () { drawAcq(); })
+                .catch(function (e) { showError(e.message); save.disabled = false; });
+            } }, []);
+            var reason = el("input", { placeholder: "reason for setting aside (logged)", style: "flex:1; font-size:11.5px;" }, []);
+            var confirm = el("button", { text: "Confirm", style: "font-size:11px; padding:3px 9px;", onclick: function () {
+              if (!reason.value.trim()) { showError("Give a reason — it goes to the Decision Log."); return; }
+              confirm.disabled = true; showError("");
+              api("/api/programs/" + state.pid + "/corpus/exclude", "POST", { item_id: k, reason: reason.value.trim() })
+                .then(function () { drawAcq(); }).catch(function (e) { showError(e.message); confirm.disabled = false; });
+            } }, []);
+            var reasonRow = el("div", { class: "hidden", style: "display:flex; gap:6px; margin-top:3px;" }, [reason, confirm]);
+            var aside = el("button", { text: "Set aside", title: "Drop this source from the required set (logged)", style: "font-size:11px; padding:3px 9px; background:var(--panel); color:var(--text); border:1px solid var(--line);", onclick: function () { reasonRow.classList.toggle("hidden"); } }, []);
+            // Upload the document for a source that can't be fetched by URL.
+            var fileIn = el("input", { type: "file", style: "font-size:11px; flex:1;" }, []);
+            var up = el("button", { text: "Upload document", title: "Supply this source's text from a PDF, Word, HTML, or text file", style: "font-size:11px; padding:3px 9px;", onclick: function () {
+              if (!fileIn.files || !fileIn.files[0]) { showError("Choose a document to upload first."); return; }
+              up.disabled = true; showError("");
+              var fd = new FormData(); fd.append("item_id", k); fd.append("file", fileIn.files[0]);
+              apiUpload("/api/programs/" + state.pid + "/corpus/upload", fd)
+                .then(function () { drawAcq(); })
+                .catch(function (e) { showError(e.message); up.disabled = false; });
+            } }, []);
+            acqBox.appendChild(el("div", { style: "margin-top:6px;" }, [
+              el("div", { class: "dim", style: "font-size:11px;", text: "✗ " + k + " — " + lastErr }, []),
+              el("div", { style: "display:flex; gap:6px; margin-top:2px;" }, [inp, save, aside]),
+              el("div", { style: "display:flex; gap:6px; margin-top:3px; align-items:center;" }, [
+                el("span", { class: "dim", style: "font-size:11px; white-space:nowrap;", text: "or upload it:" }, []), fileIn, up]),
+              reasonRow
+            ]));
+          });
+          Object.keys(s.items).filter(function (k) { return s.items[k].status === "excluded"; }).forEach(function (k) {
+            var restore = el("button", { text: "Restore", style: "font-size:10.5px; padding:2px 8px; margin-left:6px; background:var(--panel); color:var(--text); border:1px solid var(--line);", onclick: function () {
+              api("/api/programs/" + state.pid + "/corpus/exclude", "POST", { item_id: k, undo: true })
+                .then(function () { drawAcq(); }).catch(function (e) { showError(e.message); });
+            } }, []);
+            acqBox.appendChild(el("div", { class: "dim", style: "font-size:11px; margin-top:4px;" }, [
+              el("span", { text: "⊘ set aside — " + k }, []), restore
+            ]));
+          });
+        }).catch(function (e) { acqBox.textContent = ""; });
+      }
+      drawAcq();
+    } else {
+      var who = el("input", { placeholder: "Your name" }, []);
+      var role = el("select", {}, []);
+      ["Corpus Steward", "Distillation Lead", "Program Owner"].forEach(function (r) {
+        role.appendChild(el("option", { value: r, text: r }, []));
+      });
+      var rat = el("textarea", { rows: "2", placeholder: "Rationale (required — goes to the Decision Log)" }, []);
+      var btn = el("button", { text: "Freeze manifest ⚖", style: "margin-top:6px;", onclick: function () {
+        showError("");
+        api("/api/programs/" + state.pid + "/manifest/freeze", "POST",
+            { name: who.value.trim(), role: role.value, rationale: rat.value.trim() })
+          .then(function () { renderCorpus(); })
+          .catch(function (e) { showError(e.message); });
+      } }, []);
+      pane.appendChild(discoverPanel());
+      pane.appendChild(corpusAddForm());
+      pane.appendChild(uploadSourceForm());
+      if (m.items.length) {
+        var box = el("div", { style: "border:1px solid var(--warn); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+          el("span", { class: "badge awaiting", text: "UNFROZEN" }, []),
+          el("span", { class: "dim", text: "  " + m.items.length + " items — freeze to pin the corpus (OR-7: after this, changes go to the scope-change queue)" }, []),
+          who, role, rat, el("div", {}, [btn])
+        ]);
+        pane.appendChild(box);
+      }
+    }
+    if ((m.gaps || []).length) {
+      var g = el("div", { style: "margin-bottom:10px;" }, [el("b", { text: "Gap register (" + m.gaps.length + ")" }, [])]);
+      m.gaps.forEach(function (gap) {
+        g.appendChild(el("div", { class: "dim", style: "font-size:12px; margin-top:3px;", text: "• " + gap.gap_id + ": " + gap.description }, []));
+      });
+      pane.appendChild(g);
+    }
+    var fams = {};
+    m.items.forEach(function (i) { fams[i.family] = (fams[i.family] || 0) + 1; });
+    var filt = el("select", { onchange: function () { drawRows(filt.value); } }, []);
+    filt.appendChild(el("option", { value: "", text: "all families (" + m.items.length + ")" }, []));
+    Object.keys(fams).sort().forEach(function (f) {
+      filt.appendChild(el("option", { value: f, text: f + " (" + fams[f] + ")" }, []));
+    });
+    pane.appendChild(el("div", { style: "display:flex; align-items:center; gap:6px;" }, [
+      filt,
+      dlButton(state.pid + "-manifest.json", "application/json", function () { return JSON.stringify(m, null, 2); }, "Download the manifest (JSON)"),
+      dlButton(state.pid + "-manifest.csv", "text/csv", function () {
+        return toCsv((m.items || []).map(function (i) {
+          return { item_id: i.item_id, title: i.title, issuer: i.issuer, family: i.family,
+            status: i.status, locator: i.locator, evidence_role: i.evidence_role || "", url: i.url || "" };
+        }), ["item_id", "title", "issuer", "family", "status", "locator", "evidence_role", "url"]);
+      }, "Download the corpus as CSV")
+    ]));
+    var tblWrap = el("div", {}, []);
+    pane.appendChild(tblWrap);
+    function drawRows(fam) {
+      tblWrap.innerHTML = "";
+      var table = el("table", { style: "margin-top:8px;" }, []);
+      table.appendChild(el("tr", {}, [el("th", { text: "item" }, []), el("th", { text: "issuer" }, []), el("th", { text: "status" }, [])]));
+      m.items.filter(function (i) { return !fam || i.family === fam; }).forEach(function (i) {
+        table.appendChild(el("tr", {}, [
+          el("td", {}, [el("b", { text: i.item_id }, []), el("div", { class: "dim", style: "font-size:11.5px;", text: (i.title || "").slice(0, 80) }, []),
+                        el("div", { class: "dim", style: "font-size:11px;", text: i.locator + " · " + (i.evidence_role || "") }, []),
+                        (m.frozen ? el("span", {}, []) : (function () {
+                          var rm = el("button", { text: "remove", style: "font-size:10.5px; padding:2px 7px; margin-top:3px; background:var(--bad);", onclick: function () {
+                            api("/api/programs/" + state.pid + "/manifest/items/" + encodeURIComponent(i.item_id), "DELETE")
+                              .then(function () { renderCorpus(); }).catch(function (e) { showError(e.message); });
+                          } }, []); return rm;
+                        })())]),
+          el("td", { text: i.issuer }, []),
+          el("td", {}, [el("span", { class: "badge " + (i.status === "live" ? "ratified" : "awaiting"), text: i.status }, [])])
+        ]));
+      });
+      tblWrap.appendChild(table);
+    }
+    drawRows("");
+    // Allow an in-place add (from the discovery queue) to refresh the table
+    // without re-rendering the whole tab and wiping the open queue.
+    window._redrawCorpusRows = m.frozen ? null : function () {
+      api("/api/programs/" + state.pid + "/manifest").then(function (mm) { m.items = mm.items || []; drawRows(filt.value); });
+    };
+  }).catch(function () {
+    // No manifest yet — build one from scratch, or import a bundled slice.
+    window._redrawCorpusRows = null;
+    pane.appendChild(el("div", { class: "dim", style: "margin-bottom:8px;", text: "No corpus yet. Discover candidate sources, or add them one at a time:" }, []));
+    pane.appendChild(discoverPanel());
+    pane.appendChild(corpusAddForm());
+    api("/api/slices").then(function (slices) {
+      if (!slices.length) { return; }
+      pane.appendChild(el("div", { class: "dim", style: "margin:10px 0 8px;", text: "…or import a curated corpus slice bundled with the app:" }, []));
+      slices.forEach(function (s) {
+        var b = el("button", { text: "Import " + s.slice_id + " (" + s.items + " items)", onclick: function () {
+          showError("");
+          api("/api/programs/" + state.pid + "/manifest/import", "POST", { slice_id: s.slice_id })
+            .then(function () { renderCorpus(); })
+            .catch(function (e) { showError(e.message); });
+        } }, []);
+        pane.appendChild(el("div", { style: "margin-bottom:6px;" }, [b]));
+        pane.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-bottom:10px;", text: s.source_note }, []));
+      });
+    }).catch(function (e) { showError(e.message); });
+  });
+}
+
+/* ---------------- blueprint tab (M3.2: P2 distillation) ---------------- */
+
+function renderBlueprint() {
+  var pane = $("pane-blueprint"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program first." }, [])); return; }
+  Promise.all([
+    api("/api/programs/" + state.pid + "/blueprint"),
+    api("/api/programs/" + state.pid + "/corpus/status").catch(function () { return null; })
+  ]).then(function (_res) {
+    var b = _res[0], cs = _res[1];
+    var c = b.counts;
+    // Distillation reads FETCHED source texts. If none are fetched, say so and
+    // let the user acquire them right here — keyed on acquisition status, so the
+    // notice clears the moment texts arrive (not on stale extraction errors).
+    if (cs && cs.counts && cs.counts.fetched === 0 && (cs.counts.pending + cs.counts.error) > 0) {
+      var need = cs.counts.pending + cs.counts.error;
+      var abProg = el("div", { class: "dim", style: "font-size:12px; margin-top:7px;" }, []);
+      var ab = el("button", { text: "Acquire source texts now", onclick: function () {
+        ab.disabled = true;
+        (function step() {
+          abProg.textContent = "fetching source texts…";
+          api("/api/programs/" + state.pid + "/corpus/acquire", "POST", { limit: 6, retry_errors: false }).then(function (r) {
+            var rc = r.counts;
+            abProg.textContent = rc.fetched + " fetched · " + rc.pending + " pending · " + rc.error + " errors";
+            if (r.processed > 0 && rc.pending > 0) { step(); } else { refreshTop(); renderBlueprint(); }
+          }).catch(function (e) { showError(e.message); ab.disabled = false; });
+        })();
+      } }, []);
+      pane.appendChild(el("div", { style: "border:1px solid var(--warn); background:rgba(217,164,65,.09); border-radius:8px; padding:10px 13px; margin-bottom:10px;" }, [
+        el("b", { text: "⚠ Source texts haven't been acquired yet" }, []),
+        el("div", { class: "dim", style: "font-size:12px; margin:4px 0 8px;", text: "Distillation reads each source's fetched text — but none have been fetched for this corpus. Acquire them here (fetching " + need + " sources may take a minute), then run “Distill next batch” below. You can also do this from the Corpus tab." }, []),
+        ab, abProg
+      ]));
+    }
+    pane.appendChild(el("div", { class: "dim", style: "font-size:12px; margin-bottom:8px;",
+      text: "Scope: " + b.scope.slice(0, 220) + (b.scope.length > 220 ? "…" : "") }, []));
+    var head = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+      el("b", { text: "Extraction" }, []),
+      el("span", { class: "dim", text: "  " + c.extracted + " extracted · " + c.pending + " pending · " + c.error + " errors  " }, []),
+      (function () {
+        var a = el("a", { class: "doclink", text: "Open Derived Blueprint →" }, []);
+        a.href = "/api/programs/" + state.pid + "/blueprint/render"; a.target = "_blank";
+        return a;
+      })(),
+      dlDoc("/api/programs/" + state.pid + "/blueprint/render", state.pid + "-derived-blueprint.html"),
+      (Object.keys((b.defects || {}).runs || {}).length
+        ? el("button", { text: "⬇ Defect Register (Word)", title: "Download every defect finding, with sources and verbatim quotes, as a Word document",
+            style: "font-size:11px; padding:2px 8px; margin-left:8px;", onclick: function () {
+              window.location = "/api/programs/" + encodeURIComponent(state.pid) + "/blueprint/defects/register.docx"; } }, [])
+        : el("span", {}, [])),
+      // executive summary is generated automatically once distillation is complete
+      // (see auto-trigger below) — this span reports its state, no button needed.
+      el("span", { id: "bp-summary-status", class: "dim", style: "font-size:11.5px; margin-left:8px;" }, [])
+    ]);
+    pane.appendChild(head);
+    if (c.pending > 0 || c.error > 0) {
+      var retry = c.pending === 0;
+      var prog = el("div", { class: "dim", style: "font-size:12px; margin-top:4px;" }, []);
+      var btn = el("button", { text: retry ? "Retry errored extractions" : "Distill next batch (4 items)", style: "margin-top:6px;", onclick: function () {
+        btn.disabled = true;
+        prog.textContent = "distilling… (each item is a full model read — expect ~1 min/item)";
+        api("/api/programs/" + state.pid + "/blueprint/extract", "POST", { limit: 4, retry_errors: retry })
+          .then(function (r) { refreshTop(); renderBlueprint(); })
+          .catch(function (e) { showError(e.message); btn.disabled = false; prog.textContent = ""; });
+      } }, []);
+      head.appendChild(btn); head.appendChild(prog);
+    }
+    // defect register (rendered ABOVE the item lists so completed runs are visible)
+    var runs = (b.defects || {}).runs || {};
+    Object.keys(runs).forEach(function (rid) {
+      var run = runs[rid];
+      var dbox = el("div", { style: "border:1px solid var(--warn); border-radius:8px; padding:8px 11px; margin-top:8px;" }, []);
+      dbox.appendChild(el("div", {}, [el("b", { text: "Defects — " + rid }, []),
+        el("span", { class: "dim", text: "  " + run.findings.length + " findings" }, [])]));
+      run.findings.forEach(function (fd) {
+        dbox.appendChild(el("div", { style: "margin-top:5px; font-size:12.5px;" }, [
+          el("span", { class: "badge awaiting", text: fd.code }, []),
+          el("b", { text: "  " + fd.title }, []),
+          el("div", { class: "dim", style: "font-size:11.5px;", text: fd.description.slice(0, 300) }, []),
+          el("div", { class: "dim", style: "font-size:11px;", text: "↳ " + fd.locations.map(function (l) { return l.item_id + (l.verified ? " ✓" : ""); }).join(", ") }, [])
+        ]));
+      });
+      pane.appendChild(dbox);
+    });
+    // families
+    var fams = b.assembly.families || {};
+    Object.keys(fams).sort().forEach(function (fam) {
+      var f = fams[fam];
+      var box = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:8px 11px; margin-bottom:6px;" }, []);
+      box.appendChild(el("div", {}, [
+        el("b", { text: fam }, []),
+        el("span", { class: "dim", text: "  " + f.obligations + " obligations · " + f.definitions + " definitions" }, [])
+      ]));
+      f.items.forEach(function (it) {
+        var rec = (b.items || {})[it.item_id] || {};
+        var stat = rec.status || "pending";
+        var line = el("div", { class: "dim", style: "font-size:11.5px; margin-top:2px; cursor:" + (stat === "extracted" ? "pointer" : "default") + ";",
+          text: (stat === "extracted" ? (it.nothing_in_scope ? "∅ " : "✓ ") : stat === "error" ? "✗ " : "· ") + it.item_id +
+                (rec.citations_total ? "  (" + rec.citations_verified + "/" + rec.citations_total + " quotes verified)" : "") +
+                (rec.errors ? "  " + rec.errors[rec.errors.length - 1].slice(0, 80) : "") }, []);
+        if (stat === "extracted") {
+          line.addEventListener("click", function () {
+            api("/api/programs/" + state.pid + "/blueprint/extraction/" + it.item_id).then(function (ex) {
+              var old = $("bp-detail"); if (old) old.remove();
+              var pre = el("pre", { id: "bp-detail", text: JSON.stringify(ex, null, 2) }, []);
+              box.appendChild(pre);
+            }).catch(function (e) { showError(e.message); });
+          });
+        }
+        box.appendChild(line);
+      });
+      // per-family defect run button (only when all items in family are done)
+      var allDone = f.items.every(function (it) { return ((b.items || {})[it.item_id] || {}).status === "extracted"; });
+      if (allDone) {
+        var famRun = runs["defects-" + fam];                 // already detected for this family?
+        var dbLabel = famRun
+          ? "✓ Defects detected: " + fam + " (" + (famRun.findings || []).length + ") · re-run"
+          : "Detect defects: " + fam;
+        var db = el("button", { text: dbLabel,
+          style: "margin-top:6px; font-size:12px;" + (famRun ? " opacity:.65;" : ""),
+          onclick: function () {
+            runSlow(db, dbLabel, function () {
+              return api("/api/programs/" + state.pid + "/blueprint/defects", "POST", { family: fam });
+            }).then(function () { refreshTop(); renderBlueprint(); })
+              .catch(function (e) { showError(e.message); });
+          } }, []);
+        box.appendChild(db);
+      }
+      pane.appendChild(box);
+    });
+    if (c.pending === 0 && c.error === 0) {
+      var xRun = runs["defects-cross"];                       // already run the cross-corpus pass?
+      var xbLabel = xRun
+        ? "✓ Cross-corpus defects detected (" + (xRun.findings || []).length + ") · re-run"
+        : "Detect defects: cross-corpus pass";
+      var xb = el("button", { text: xbLabel,
+        style: "margin:6px 0;" + (xRun ? " opacity:.65;" : ""),
+        onclick: function () {
+          runSlow(xb, xbLabel, function () {
+            return api("/api/programs/" + state.pid + "/blueprint/defects", "POST", { family: null });
+          }).then(function () { refreshTop(); renderBlueprint(); })
+            .catch(function (e) { showError(e.message); });
+        } }, []);
+      pane.appendChild(xb);
+    }
+
+    // "You're done here" banner — pinned to the top of the tab once every source
+    // is extracted and each family's defects are detected, so the open items in
+    // the pipeline (Refactor/Target/Align) aren't mistaken for unfinished work here.
+    var famKeys = Object.keys(fams);
+    // A family whose every source came back "nothing in scope" has nothing to detect defects in,
+    // so it must not hold back completion (or the auto-generated executive summary).
+    var allFamDefects = famKeys.length > 0 && famKeys.every(function (fam) {
+      var its = (fams[fam] || {}).items || [];
+      var allEmpty = its.length > 0 && its.every(function (it) { return it.nothing_in_scope; });
+      return runs["defects-" + fam] || allEmpty;
+    });
+    var distillComplete = c.pending === 0 && c.error === 0 && allFamDefects;
+
+    // Executive summary: generated automatically the moment distillation completes
+    // (no button). Advisory only — never a governed artifact.
+    var sstat = $("bp-summary-status");
+    if (sstat) {
+      if (b.has_summary === true) {
+        sstat.textContent = "· ✓ Executive summary included";
+      } else if (distillComplete && b.has_summary === false) {  // strict: never auto-fire when the field is absent (older server)
+        if (!window.__bpSummarizing) window.__bpSummarizing = {};
+        if (!window.__bpSummarizing[state.pid]) {
+          window.__bpSummarizing[state.pid] = true;
+          sstat.textContent = "· preparing executive summary… (~1 min, advisory)";
+          api("/api/programs/" + state.pid + "/blueprint/summarize", "POST", {})
+            .then(function () { window.__bpSummarizing[state.pid] = false; renderBlueprint(); })
+            .catch(function (e) {
+              window.__bpSummarizing[state.pid] = false;
+              if (sstat) sstat.textContent = "· executive summary could not be generated — " + (e.message || "error");
+            });
+        } else {
+          sstat.textContent = "· preparing executive summary… (~1 min, advisory)";
+        }
+      }
+    }
+
+    if (distillComplete) {
+      var extras = [];
+      if (!runs["defects-cross"]) extras.push("the cross-corpus pass");
+      var done = el("div", { style: "border:1px solid var(--ok); background:rgba(26,127,55,.10); border-radius:8px; padding:11px 14px; margin-bottom:12px;" }, [
+        el("b", { style: "color:var(--ok);", text: "✓ Distillation complete — nothing left to do on this tab" }, []),
+        el("div", { class: "dim", style: "font-size:12px; margin:5px 0 9px;",
+          text: "All " + c.extracted + " sources are extracted and defects are detected for every family. "
+              + "The open items in the pipeline — Refactor, Target Blueprint, Align — are later steps, not unfinished work here."
+              + (extras.length ? " (Optional: you can still run " + extras.join(" and ") + ", but it isn't required to continue.)" : "") }, []),
+        el("button", { text: "Go to Refactor →", style: "font-weight:600;",
+          onclick: function () { showTab("refactor"); } }, [])
+      ]);
+      pane.insertBefore(done, pane.firstChild);
+    }
+  }).catch(function (e) { pane.appendChild(el("div", { class: "err", text: e.message }, [])); });
+}
+
+/* ---------------- refactor tab (M4: P3 refactor pass) ---------------- */
+
+var CLASSES = ["codify", "clarify", "fill_gap", "change", "unresolved"];
+
+function opCard(op, summary) {
+  var box = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:8px;" }, []);
+  var d = op.draft_classification || {};
+  box.appendChild(el("div", {}, [
+    el("span", { class: "badge awaiting", text: op.operation.op_type }, []),
+    el("span", { class: "badge", text: "draft: " + d.draft_effect_class + " (" + (d.confidence || "?") + ")" }, []),
+    el("b", { text: "  " + op.op_id }, []),
+    el("span", { class: "dim", text: "  " + (op.defect_code || "") + " · " + (op.defect_title || "").slice(0, 90) }, [])
+  ]));
+  box.appendChild(el("div", { style: "font-size:12.5px; margin-top:4px;", text: op.operation.proposal }, []));
+  box.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;",
+    text: "targets: " + op.operation.targets.map(function (t) { return t.item_id + (t.element_ref ? "→" + t.element_ref : ""); }).join(", ")
+        + " · quotes " + op.citations_verified + "/" + op.citations_total + " verified" }, []));
+  var det = el("div", { class: "dim hidden", style: "font-size:11.5px; margin-top:4px; white-space:pre-wrap;" }, []);
+  det.textContent = "RATIONALE: " + op.operation.rationale +
+    "\n\nDRAFT CLASSIFICATION (model-drafted, NOT authoritative — you classify):\n" + (d.baseline_reasoning || "") +
+    (d.evidentiary_ceiling_notes ? "\n\nCEILING: " + d.evidentiary_ceiling_notes : "") +
+    "\n\nCITATIONS:\n" + (op.operation.citations || []).map(function (c) { return (c.verified ? "✓ " : "✗ ") + '"' + c.quote + '"'; }).join("\n");
+  var tog = el("div", { class: "dim", style: "font-size:11px; cursor:pointer; margin-top:3px;", text: "▸ details & draft classification" }, []);
+  tog.addEventListener("click", function () { det.classList.toggle("hidden"); });
+  box.appendChild(tog); box.appendChild(det);
+
+  if (op.status === "needs_review" || op.status === "eligible" || op.status === "parked") {
+    var form = el("div", { style: "margin-top:7px; border-top:1px dashed var(--line); padding-top:7px;" }, []);
+    var clsSel = el("select", {}, CLASSES.map(function (c) {
+      var o = el("option", { text: c }, []); o.value = c;
+      if (c === d.draft_effect_class) o.selected = true; return o;
+    }));
+    var actSel = el("select", {}, ["accept", "modify", "reject", "park"].map(function (a) {
+      var o = el("option", { text: a }, []); o.value = a;
+      if (op.status === "parked" && a === "reject") o.selected = true; return o;
+    }));
+    var rat = el("textarea", { rows: "2", placeholder: "Disposition rationale (required — this is the ⚖ record)", style: "width:100%; margin-top:4px;" }, []);
+    var mod = el("textarea", { rows: "2", placeholder: "Modified proposal (only for action=modify)", style: "width:100%; margin-top:4px;", class: "hidden" }, []);
+    actSel.addEventListener("change", function () { mod.classList.toggle("hidden", actSel.value !== "modify"); });
+    var btn = el("button", { text: "Record disposition", style: "margin-top:5px;", onclick: function () {
+      btn.disabled = true;
+      api("/api/programs/" + state.pid + "/refactor/operations/" + op.op_id + "/disposition", "POST", {
+        name: $("rev-name").value || "", role: $("rev-role").value,
+        action: actSel.value, effect_class: clsSel.value,
+        rationale: rat.value, modified_proposal: mod.value || null
+      }).then(function () { showError(""); renderRefactor(); })
+        .catch(function (e) { showError(e.message); btn.disabled = false; });
+    } }, []);
+    form.appendChild(el("span", { class: "dim", style: "font-size:11.5px;", text: "your effect class (NG2 — the human classification): " }, []));
+    form.appendChild(clsSel);
+    form.appendChild(el("span", { class: "dim", style: "font-size:11.5px;", text: "  action: " }, []));
+    form.appendChild(actSel);
+    form.appendChild(rat); form.appendChild(mod); form.appendChild(btn);
+    box.appendChild(form);
+  } else if (op.disposition) {
+    var dd = op.disposition;
+    box.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:5px;",
+      text: "⚖ " + dd.action + " as " + dd.effect_class + " — " + dd.reviewer.name + " (" + dd.reviewer.role + "): " + dd.rationale.slice(0, 160) }, []));
+  }
+  return box;
+}
+
+function renderRefactor() {
+  var pane = $("pane-refactor"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program first." }, [])); return; }
+  api("/api/programs/" + state.pid + "/refactor").then(function (r) {
+    var c = r.counts;
+    var head = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+      el("b", { text: (r.mode === "redesign" ? "Refactor pass (redesign prerequisite — OR-8)" : "Refactor pass") }, []),
+      (function () {
+        var a = el("a", { class: "guidelink", text: "📖 Reviewer's Guide (Refactor)" }, []);
+        a.href = "/guide.html"; a.target = "_blank"; return a;
+      })(),
+      (function () {
+        if (r.mode !== "redesign") return el("span", {}, []);
+        var a = el("a", { class: "guidelink", text: "📖 Reviewer's Guide (Redesign)" }, []);
+        a.href = "/guide-redesign.html"; a.target = "_blank"; return a;
+      })(),
+      el("div", { class: "dim", style: "font-size:12px; margin-top:3px;",
+        text: r.findings_processed + "/" + r.findings_total + " defects worked · " +
+              c.needs_review + " need review · " + c.eligible + " eligible (codify) · " +
+              c.finalized + " finalized · " + c.parked + " parked · " + c.rejected + " rejected · $" + r.cost_usd }, [])
+    ]);
+    pane.appendChild(head);
+    // reviewer identity (shared by all disposition forms)
+    var idrow = el("div", { style: "margin-bottom:8px; font-size:12px;" }, [
+      el("span", { class: "dim", text: "Reviewer: " }, []),
+      el("input", { id: "rev-name", placeholder: "name", value: state.revName || "" }, []),
+      el("select", { id: "rev-role" }, [
+        (function () { var o = el("option", { text: "Policy Reviewer" }, []); o.value = "Policy Reviewer"; return o; })(),
+        (function () { var o = el("option", { text: "Program Owner" }, []); o.value = "Program Owner"; return o; })()
+      ])
+    ]);
+    pane.appendChild(idrow);
+    $("rev-name").addEventListener("change", function () { state.revName = $("rev-name").value; });
+
+    // phase actions live at the TOP (B2d) — the queue scrolls beneath them
+    var inv = el("button", { text: "Run invariants (P3.7)", style: "margin-top:10px;", onclick: function () {
+      inv.disabled = true;
+      api("/api/programs/" + state.pid + "/refactor/invariants", "POST", {})
+        .then(function () { renderRefactor(); })
+        .catch(function (e) { showError(e.message); inv.disabled = false; });
+    } }, []);
+    pane.appendChild(inv);
+    if (r.invariants) {
+      var ib = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:8px 11px; margin-top:6px;" }, [
+        el("b", { text: "Invariants — " + (r.invariants.pass ? "PASS" : "FAILING") }, [])]);
+      r.invariants.checks.forEach(function (ck) {
+        ib.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;",
+          text: (ck.status === "pass" ? "✓ " : ck.status === "warn" ? "△ " : "✗ ") + ck.name + " — " + ck.details.slice(0, 220) }, []));
+      });
+      pane.appendChild(ib);
+    }
+
+    if (r.ratified) {
+      var rb0 = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-top:8px;" }, [
+        el("b", { text: "✓ Ratified — " + (r.mode === "redesign" ? "Refactored Blueprint certified (redesign baseline)" : "Target Blueprint frozen") }, [])]);
+      if (r.mode !== "redesign") {
+        var ci = el("input", { placeholder: "successor id (e.g. liquidity-redesign-p2)", style: "margin-left:8px; font-size:11.5px;" }, []);
+        var cb = el("button", { text: "Charter redesign successor (ADR-007)", style: "margin-left:6px; font-size:11.5px;", onclick: function () {
+          cb.disabled = true;
+          api("/api/programs/" + state.pid + "/charter-successor", "POST", { successor_id: ci.value })
+            .then(function () { showError(""); refreshTop(); cb.textContent = "✓ chartered — select it in the program list"; })
+            .catch(function (e) { showError(e.message); cb.disabled = false; });
+        } }, []);
+        rb0.appendChild(ci); rb0.appendChild(cb);
+      } else {
+        rb0.appendChild(el("button", { text: "Next: Redesign →", style: "margin-left:8px; font-size:11.5px;",
+          onclick: function () { refreshTop(); showTab("redesign"); } }, []));
+      }
+      pane.appendChild(rb0);
+    } else {
+      var ratTxt = el("textarea", { id: "ratify-rationale", rows: "2", placeholder: "Ratification rationale (required, logged)", style: "width:100%; margin-top:10px;" }, []);
+      var rb = el("button", { text: r.mode === "redesign" ? "Certify Refactored Blueprint (⚖ Program Owner)" : "Ratify Target Blueprint (⚖ Program Owner)",
+        style: "margin-top:5px;", onclick: function () {
+        rb.disabled = true;
+        api("/api/programs/" + state.pid + "/refactor/ratify", "POST",
+            { name: $("rev-name").value || "", role: "Program Owner", rationale: ratTxt.value })
+          .then(function () { showError(""); renderRefactor(); })
+          .catch(function (e) { showError(e.message); rb.disabled = false; });
+      } }, []);
+      pane.appendChild(ratTxt); pane.appendChild(el("div", {}, [rb]));
+    }
+
+
+    if (r.findings_processed < r.findings_total || r.findings_errors.length) {
+      var retry = r.findings_processed + r.findings_errors.length >= r.findings_total && r.findings_errors.length > 0;
+      var prog = el("div", { class: "dim", style: "font-size:12px; margin-top:4px;" }, []);
+      var pb = el("button", { text: retry ? "Retry errored proposals" : "Propose operations (next 4 defects)", onclick: function () {
+        pb.disabled = true; prog.textContent = "proposing + draft-classifying… (two model calls per defect, ~1-2 min per batch)";
+        api("/api/programs/" + state.pid + "/refactor/propose", "POST", { limit: 4, retry_errors: retry })
+          .then(function () { renderRefactor(); })
+          .catch(function (e) { showError(e.message); pb.disabled = false; prog.textContent = ""; });
+      } }, []);
+      head.appendChild(pb); head.appendChild(prog);
+    }
+
+    var ops = Object.keys(r.operations).map(function (k) { return r.operations[k]; });
+    var order = { needs_review: 0, eligible: 1, parked: 2, finalized: 3, rejected: 4 };
+    ops.sort(function (a, b) { return (order[a.status] - order[b.status]) || a.op_id.localeCompare(b.op_id); });
+    var groups = { needs_review: "Needs review (⚖ per instance)", eligible: "Eligible — codify (sampled review)",
+                   parked: "Redesign Backlog (change/unresolved — OR-1: may not finalize here)",
+                   finalized: "Finalized", rejected: "Rejected" };
+    Object.keys(groups).forEach(function (st) {
+      var subset = ops.filter(function (o) { return o.status === st; });
+      if (!subset.length) return;
+      pane.appendChild(el("div", { style: "margin:10px 0 6px 0;" }, [el("b", { text: groups[st] + " — " + subset.length }, [])]));
+      subset.forEach(function (o) { pane.appendChild(opCard(o, r)); });
+    });
+
+    if (r.cannot_express.length) {
+      var ce = el("div", { style: "border:1px solid var(--warn); border-radius:8px; padding:8px 11px; margin-top:8px;" }, [
+        el("b", { text: "Whitelist findings (P3.1 — proposed ADRs, not edits)" }, [])]);
+      r.cannot_express.forEach(function (x) {
+        ce.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;", text: x.finding_ref + ": " + x.note }, []));
+      });
+      pane.appendChild(ce);
+    }
+
+  }).catch(function (e) { pane.appendChild(el("div", { class: "err", text: e.message }, [])); });
+}
+
+/* ---------------- redesign tab (P0.9 + P3D) ---------------- */
+
+function rdCard(op) {
+  var box = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:8px;" }, []);
+  var d = op.draft_classification || {};
+  var hook = (op.operation.objective_hook || {});
+  box.appendChild(el("div", {}, [
+    el("span", { class: "badge awaiting", text: op.operation.op_type }, []),
+    el("span", { class: "badge", text: "draft: " + d.draft_effect_class }, []),
+    el("span", { class: "badge", text: "hook: " + (hook.objective_id || "NONE") }, []),
+    el("b", { text: "  " + op.op_id }, []),
+    el("span", { class: "dim", text: "  " + (op.misalignment_code || "") + " · " + (op.misalignment_title || "").slice(0, 80) }, [])
+  ]));
+  box.appendChild(el("div", { style: "font-size:12.5px; margin-top:4px;", text: op.operation.proposal }, []));
+  if (op.operation.tradeoff) {
+    var t = op.operation.tradeoff;
+    box.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;",
+      text: "tradeoff: advances " + t.advances + " at cost to " + t.costs + " — ranking basis: " + (t.ranking_basis || "NONE (must return to Principal)") }, []));
+  }
+  var det = el("div", { class: "dim hidden", style: "font-size:11.5px; margin-top:4px; white-space:pre-wrap;" }, []);
+  det.textContent = "HOOK: " + (hook.how || "(none)") + "\n\nRATIONALE: " + op.operation.rationale +
+    "\n\nDRAFT CLASSIFICATION (advisory):\n" + (d.baseline_reasoning || "") +
+    "\n\nCITATIONS:\n" + (op.operation.citations || []).map(function (c) { return ((c && c.verified) ? "✓ " : "· ") + '"' + (c.quote || c) + '"'; }).join("\n");
+  var tog = el("div", { class: "dim", style: "font-size:11px; cursor:pointer; margin-top:3px;", text: "▸ details" }, []);
+  tog.addEventListener("click", function () { det.classList.toggle("hidden"); });
+  box.appendChild(tog); box.appendChild(det);
+
+  if (op.status === "needs_review" || op.status === "returned_tradeoff") {
+    var form = el("div", { style: "margin-top:7px; border-top:1px dashed var(--line); padding-top:7px;" }, []);
+    var clsSel = el("select", {}, CLASSES.map(function (c) {
+      var o = el("option", { text: c }, []); o.value = c;
+      if (c === d.draft_effect_class) o.selected = true; return o; }));
+    var actSel = el("select", {}, ["accept", "modify", "reject", "return"].map(function (a) {
+      var o = el("option", { text: a }, []); o.value = a; return o; }));
+    var rat = el("textarea", { rows: "2", placeholder: "Disposition rationale (required)", style: "width:100%; margin-top:4px;" }, []);
+    var mod = el("textarea", { rows: "2", placeholder: "Modified proposal (action=modify)", style: "width:100%; margin-top:4px;", class: "hidden" }, []);
+    actSel.addEventListener("change", function () { mod.classList.toggle("hidden", actSel.value !== "modify"); });
+    var btn = el("button", { text: "Record disposition", style: "margin-top:5px;", onclick: function () {
+      btn.disabled = true;
+      api("/api/programs/" + state.pid + "/redesign/operations/" + op.op_id + "/disposition", "POST", {
+        name: $("rd-name").value || "", role: $("rd-role").value,
+        action: actSel.value, effect_class: clsSel.value,
+        rationale: rat.value, modified_proposal: mod.value || null
+      }).then(function () { showError(""); renderRedesign(); })
+        .catch(function (e) { showError(e.message); btn.disabled = false; });
+    } }, []);
+    form.appendChild(el("span", { class: "dim", style: "font-size:11.5px;", text: "your class: " }, []));
+    form.appendChild(clsSel);
+    form.appendChild(el("span", { class: "dim", style: "font-size:11.5px;", text: "  action: " }, []));
+    form.appendChild(actSel);
+    form.appendChild(rat); form.appendChild(mod); form.appendChild(btn);
+    box.appendChild(form);
+  } else if (op.disposition) {
+    var dd = op.disposition;
+    box.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:5px;",
+      text: "⚖ " + dd.action + " as " + dd.effect_class + " — " + dd.reviewer.name + " (" + dd.reviewer.role + "): " + dd.rationale.slice(0, 160) }, []));
+  }
+  return box;
+}
+
+function renderRedesign() {
+  var pane = $("pane-redesign"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program first." }, [])); return; }
+  api("/api/programs/" + state.pid + "/redesign").then(function (r) {
+    pane.appendChild(el("div", { style: "margin-bottom:8px;" }, [
+      el("b", { text: "Redesign pass (P3D)" }, []),
+      (function () { var a = el("a", { class: "guidelink", text: "📖 Reviewer's Guide (Redesign)" }, []);
+        a.href = "/guide-redesign.html"; a.target = "_blank"; return a; })()
+    ]));
+    var idrow = el("div", { style: "margin-bottom:8px; font-size:12px;" }, [
+      el("span", { class: "dim", text: "Acting as: " }, []),
+      el("input", { id: "rd-name", placeholder: "name", value: state.revName || "" }, []),
+      el("select", { id: "rd-role" }, ["Principal", "Principal Delegate", "Policy Reviewer", "Program Owner"].map(function (x) {
+        var o = el("option", { text: x }, []); o.value = x; return o; }))
+    ]);
+    pane.appendChild(idrow);
+
+    // ----- P0.9 Mandate -----
+    if (!r.mandate) {
+      var mb = el("div", { style: "border:2px solid var(--warn); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+        el("b", { text: "P0.9 — Mandate ratification (Principal only; nothing below runs without it)" }, []),
+        el("div", { class: "dim", style: "font-size:11.5px; margin:4px 0;",
+          text: "Disposition EVERY hypothesis: adopt, amend, or discard — silence adopts nothing. Then rank the adopted objectives (highest first) and state binding constraints." }, [])
+      ]);
+      var hyps = (r.hypotheses || {}).objectives || [];
+      var rows = [];
+      hyps.forEach(function (h) {
+        var row = { id: h.objective_id };
+        var actSel = el("select", {}, ["adopt", "amend", "discard"].map(function (a) {
+          var o = el("option", { text: a }, []); o.value = a; return o; }));
+        var amend = el("textarea", { rows: "1", placeholder: "amended statement (action=amend)", style: "width:100%; margin-top:2px;", class: "hidden" }, []);
+        actSel.addEventListener("change", function () { amend.classList.toggle("hidden", actSel.value !== "amend"); });
+        var rat = el("input", { placeholder: "rationale (required)", style: "width:60%; margin-left:6px;" }, []);
+        row.act = actSel; row.amend = amend; row.rat = rat;
+        rows.push(row);
+        mb.appendChild(el("div", { style: "margin-top:6px; font-size:12.5px;" }, [
+          el("b", { text: h.objective_id + ": " }, []),
+          el("span", { text: h.statement }, []),
+          el("div", { class: "dim", style: "font-size:11px;", text: "attributed: " + JSON.stringify((h.attribution || {})) }, []),
+          actSel, rat, amend
+        ]));
+      });
+      var rank = el("input", { placeholder: "ranking, highest first, comma-separated ids (e.g. O1,O3)", style: "width:100%; margin-top:8px;" }, []);
+      var cons = el("textarea", { rows: "2", placeholder: "constraints, one per line (statutory floors etc.)", style: "width:100%; margin-top:4px;" }, []);
+      var mrat = el("textarea", { rows: "2", placeholder: "overall ratification rationale (required, logged)", style: "width:100%; margin-top:4px;" }, []);
+      var go = el("button", { text: "Ratify Mandate (⚖ Principal)", style: "margin-top:5px;", onclick: function () {
+        go.disabled = true;
+        api("/api/programs/" + state.pid + "/redesign/mandate/ratify", "POST", {
+          name: $("rd-name").value || "", role: $("rd-role").value,
+          decisions: rows.map(function (x) { return { objective_id: x.id, action: x.act.value,
+            rationale: x.rat.value, amended_statement: x.amend.value || null }; }),
+          ranking: rank.value.split(",").map(function (x) { return x.trim(); }).filter(Boolean),
+          constraints: cons.value.split("\n").map(function (x) { return x.trim(); }).filter(Boolean),
+          rationale: mrat.value
+        }).then(function () { showError(""); renderRedesign(); })
+          .catch(function (e) { showError(e.message); go.disabled = false; });
+      } }, []);
+      mb.appendChild(rank); mb.appendChild(cons); mb.appendChild(mrat); mb.appendChild(go);
+      pane.appendChild(mb);
+      return;   // nothing else renders before the Mandate exists
+    }
+
+    var m = r.mandate;
+    var mv = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:8px 11px; margin-bottom:10px;" }, [
+      el("b", { text: "✓ Ratified Mandate (" + m.objectives.length + " objectives) — frozen for the pass" }, [])]);
+    m.objectives.forEach(function (o) {
+      mv.appendChild(el("div", { style: "font-size:12px; margin-top:3px;" }, [
+        el("b", { text: o.objective_id + " " }, []), el("span", { text: o.statement }, [])]));
+    });
+    mv.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;",
+      text: "ranking: " + m.ranking.join(" > ") + (m.constraints.length ? " · constraints: " + m.constraints.join("; ") : "") }, []));
+    pane.appendChild(mv);
+
+    // ----- actions on top (B2d) -----
+    var act = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, []);
+    var c = r.counts;
+    act.appendChild(el("div", { class: "dim", style: "font-size:12px;",
+      text: r.findings_processed + "/" + r.findings_total + " misalignments worked · " +
+            c.needs_review + " need review · " + c.returned_tradeoff + " returned (tradeoff) · " +
+            c.finalized + " finalized · " + c.rejected + " rejected · $" + r.cost_usd }, []));
+    if (!r.misalignments) {
+      var mis = el("button", { text: "Detect misalignments (P3D.2)", style: "margin-top:5px;", onclick: function () {
+        mis.disabled = true; mis.textContent = "evaluating blueprint against the Mandate… (~1-2 min)";
+        api("/api/programs/" + state.pid + "/redesign/misalign", "POST", {})
+          .then(function () { renderRedesign(); })
+          .catch(function (e) { showError(e.message); mis.disabled = false; });
+      } }, []);
+      act.appendChild(mis);
+    } else if (r.findings_processed < r.findings_total || r.findings_errors.length) {
+      var retry = r.findings_processed + r.findings_errors.length >= r.findings_total && r.findings_errors.length > 0;
+      var pb = el("button", { text: retry ? "Retry errored proposals" : "Propose moves (next 4 misalignments)", style: "margin-top:5px;", onclick: function () {
+        pb.disabled = true;
+        api("/api/programs/" + state.pid + "/redesign/propose", "POST", { limit: 4, retry_errors: retry })
+          .then(function () { renderRedesign(); })
+          .catch(function (e) { showError(e.message); pb.disabled = false; });
+      } }, []);
+      act.appendChild(pb);
+    }
+    var inv = el("button", { text: "Run invariants (P3D.6)", style: "margin-top:5px; margin-left:6px;", onclick: function () {
+      inv.disabled = true;
+      api("/api/programs/" + state.pid + "/redesign/invariants", "POST", {})
+        .then(function () { renderRedesign(); })
+        .catch(function (e) { showError(e.message); inv.disabled = false; });
+    } }, []);
+    act.appendChild(inv);
+    if (r.invariants) {
+      r.invariants.checks.forEach(function (ck) {
+        act.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:2px;",
+          text: (ck.status === "pass" ? "✓ " : "✗ ") + ck.name + " — " + ck.details.slice(0, 180) }, []));
+      });
+    }
+    if (r.ratified) {
+      act.appendChild(el("div", { style: "margin-top:6px;" }, [el("b", { text: "✓ Target Blueprint (redesign) ratified — frozen" }, [])]));
+    } else {
+      var defTxt = el("textarea", { rows: "2", placeholder: "deferred objectives, one per line as ID: rationale (only if an objective is intentionally unserved)", style: "width:100%; margin-top:6px;" }, []);
+      var ratTxt = el("textarea", { rows: "2", placeholder: "ratification rationale (required)", style: "width:100%; margin-top:4px;" }, []);
+      var rb = el("button", { text: "Ratify Target Blueprint (⚖ Program Owner)", style: "margin-top:4px;", onclick: function () {
+        rb.disabled = true;
+        var defs = defTxt.value.split("\n").map(function (x) {
+          var i = x.indexOf(":"); if (i < 1) return null;
+          return { objective_id: x.slice(0, i).trim(), rationale: x.slice(i + 1).trim() };
+        }).filter(Boolean);
+        api("/api/programs/" + state.pid + "/redesign/ratify", "POST",
+            { name: $("rd-name").value || "", role: "Program Owner", rationale: ratTxt.value, deferred_objectives: defs })
+          .then(function () { showError(""); renderRedesign(); })
+          .catch(function (e) { showError(e.message); rb.disabled = false; });
+      } }, []);
+      act.appendChild(defTxt); act.appendChild(ratTxt); act.appendChild(el("div", {}, [rb]));
+    }
+    pane.appendChild(act);
+
+    // ----- misalignment findings -----
+    if (r.misalignments) {
+      var mfBox = el("div", { style: "margin-bottom:8px;" }, [el("b", { text: "Misalignment Register — " + r.misalignments.findings.length + " findings" }, [])]);
+      r.misalignments.findings.forEach(function (f, i) {
+        mfBox.appendChild(el("div", { class: "dim", style: "font-size:12px; margin-top:3px;" , text:
+          "mis#" + i + " [" + f.code + "] " + f.title + " — objectives: " + f.objective_ids.join(", ") }, []));
+      });
+      pane.appendChild(mfBox);
+    }
+
+    // ----- backlog (P3D.7) -----
+    var blIds = Object.keys(r.backlog || {});
+    if (blIds.length) {
+      pane.appendChild(el("div", { style: "margin:10px 0 6px 0;" }, [el("b", { text: "Imported Redesign Backlog — every item must be adopted, declined, or deferred (P3D.7)" }, [])]));
+      blIds.forEach(function (bid) {
+        var b = r.backlog[bid];
+        var row = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:7px 10px; margin-bottom:5px; font-size:12.5px;" }, [
+          el("b", { text: bid }, []),
+          el("span", { class: "dim", text: "  status: " + b.status + (b.entered_queue_as ? " → " + b.entered_queue_as : "") }, [])
+        ]);
+        if (b.status === "undecided") {
+          var aSel = el("select", {}, ["adopt", "decline", "defer"].map(function (a) {
+            var o = el("option", { text: a }, []); o.value = a; return o; }));
+          var oSel = el("select", {}, [(function(){var o=el("option",{text:"(objective for adopt)"},[]);o.value="";return o;})()].concat(
+            m.objectives.map(function (ob) { var o = el("option", { text: ob.objective_id }, []); o.value = ob.objective_id; return o; })));
+          var rIn = el("input", { placeholder: "rationale", style: "width:40%; margin-left:6px;" }, []);
+          var go2 = el("button", { text: "Record", style: "margin-left:6px; font-size:11.5px;", onclick: function () {
+            go2.disabled = true;
+            api("/api/programs/" + state.pid + "/redesign/backlog/" + bid + "/disposition", "POST",
+                { name: $("rd-name").value || "", role: $("rd-role").value, action: aSel.value,
+                  rationale: rIn.value, objective_id: oSel.value || null })
+              .then(function () { showError(""); renderRedesign(); })
+              .catch(function (e) { showError(e.message); go2.disabled = false; });
+          } }, []);
+          row.appendChild(el("div", { style: "margin-top:4px;" }, [aSel, oSel, rIn, go2]));
+        }
+        pane.appendChild(row);
+      });
+    }
+
+    // ----- queue -----
+    var ops = Object.keys(r.operations).map(function (k) { return r.operations[k]; });
+    var order = { returned_tradeoff: 0, needs_review: 1, finalized: 2, rejected: 3 };
+    ops.sort(function (a, b) { return (order[a.status] - order[b.status]) || a.op_id.localeCompare(b.op_id); });
+    var groups = { returned_tradeoff: "Returned — unranked tradeoff (Principal: amend the Mandate or reject)",
+                   needs_review: "Needs review (change-class → Principal)",
+                   finalized: "Finalized", rejected: "Rejected" };
+    Object.keys(groups).forEach(function (st) {
+      var subset = ops.filter(function (o) { return o.status === st; });
+      if (!subset.length) return;
+      pane.appendChild(el("div", { style: "margin:10px 0 6px 0;" }, [el("b", { text: groups[st] + " — " + subset.length }, [])]));
+      subset.forEach(function (o) { pane.appendChild(rdCard(o)); });
+    });
+
+    if (r.cannot_express.length) {
+      var ce = el("div", { style: "border:1px solid var(--warn); border-radius:8px; padding:8px 11px; margin-top:8px;" }, [
+        el("b", { text: "Returned / whitelist findings (hooks, constraints, quotes)" }, [])]);
+      r.cannot_express.forEach(function (x) {
+        ce.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;", text: x.finding_ref + ": " + x.note }, []));
+      });
+      pane.appendChild(ce);
+    }
+  }).catch(function (e) { pane.appendChild(el("div", { class: "err", text: e.message }, [])); });
+}
+
+/* ---------------- overview tab (demo orientation) ---------------- */
+
+function renderOverview() {
+  var pane = $("pane-overview"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program to see its pipeline." }, [])); return; }
+  api("/api/programs/" + state.pid + "/overview").then(function (o) {
+    applyTabVisibility(o.tabs);
+    var hd = el("div", { style: "margin-bottom:12px;" }, [
+      el("div", {}, [el("b", { style: "font-size:16px;", text: o.program_id }, []),
+                     el("span", { class: "badge", style: "margin-left:8px;", text: o.mode + " mode" }, [])]),
+      el("div", { class: "dim", style: "font-size:12.5px; margin-top:4px;", text: o.scope }, []),
+      el("div", { class: "dim", style: "font-size:12px; margin-top:6px;",
+        text: o.decision_count + " logged human decisions · $" + o.cost_usd + " model spend" }, [])
+    ]);
+    pane.appendChild(hd);
+
+    // Next-step driver (spec/55 §6): always name the next action for this program.
+    var STAGE_TAB = { purpose: "purpose", corpus: "corpus", derived: "blueprint", refactor: "refactor",
+      phase3: (o.mode === "redesign" ? "redesign" : "refactor"), target: "target", align: "align" };
+    var next = (o.stages || []).filter(function (s) { return !s.done; })[0];
+    if (next) {
+      pane.appendChild(el("div", { style: "border:1px solid var(--acc); border-radius:8px; padding:10px 13px; margin-bottom:14px;" }, [
+        el("div", { style: "font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--dim);", text: "Next step" }, []),
+        el("div", { style: "margin:3px 0 6px;" }, [el("b", { text: next.label }, []),
+          el("span", { class: "dim", text: "  " + (next.metric || "") }, [])]),
+        el("button", { text: "Go to " + next.label + " →", onclick: function () { showTab(STAGE_TAB[next.key] || "overview"); } }, [])
+      ]));
+    } else {
+      pane.appendChild(el("div", { style: "border:1px solid var(--ok); border-radius:8px; padding:9px 13px; margin-bottom:14px; color:var(--ok);",
+        text: "✓ All phases complete — download the program package below." }, []));
+    }
+
+    // Hero action (spec/54 §2.3c): one organized package of everything.
+    pane.appendChild(el("div", { style: "margin-bottom:14px;" }, [
+      el("button", { text: "⬇ Download program package", style: "font-weight:600;",
+        onclick: function () { window.location = "/api/programs/" + encodeURIComponent(state.pid) + "/package"; } }, []),
+      el("span", { class: "dim", style: "font-size:11.5px; margin-left:8px;",
+        text: "owner record — documents, decision log, corpus, transcripts" }, []),
+      el("div", { style: "margin-top:6px;" }, [
+        el("button", { text: "⬇ Download share package",
+          onclick: function () { window.location = "/api/programs/" + encodeURIComponent(state.pid) + "/package?share=true"; } }, []),
+        el("span", { class: "dim", style: "font-size:11.5px; margin-left:8px;",
+          text: "for sending on — same contents, interview transcripts left out" }, [])
+      ])
+    ]));
+
+    o.stages.forEach(function (st) {
+      var row = el("div", { class: "ovstage" }, []);
+      row.appendChild(el("div", { class: "dot", style: "color:" + (st.done ? "#1a7f37" : "#a9b0bd"),
+        text: st.done ? "●" : "○" }, []));
+      var body = el("div", { class: "body" }, [
+        el("div", { class: "ph", text: st.phase }, []),
+        el("div", {}, [el("b", { text: st.label }, []),
+                       el("span", { class: "dim", text: "  " + st.metric }, [])]),
+        st.detail ? el("div", { class: "dim", style: "font-size:11px;", text: st.detail }, []) : el("span", {}, [])
+      ]);
+      row.appendChild(body);
+      if (st.link) {
+        var a = el("a", { class: "doclink", text: "Open →" }, []);
+        a.href = st.link; a.target = "_blank"; row.appendChild(a);
+        row.appendChild(dlDoc(st.link, state.pid + "-" + st.key + ".html"));
+      }
+      pane.appendChild(row);
+    });
+
+    // The decision log now lives in the read-only ledger on the right.
+    pane.appendChild(el("div", { class: "dim", style: "margin-top:14px; font-size:12px;",
+      text: "The full decision log, model provenance, and transcripts are in the Record panel on the right → (program-wide on this tab)." }, []));
+  }).catch(function (e) { pane.appendChild(el("div", { class: "err", text: e.message }, [])); });
+}
+
+/* ---------------- target blueprint tab (P3 output, readable) ---------------- */
+
+function renderTarget() {
+  var pane = $("pane-target"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program first." }, [])); return; }
+  var url = "/api/programs/" + state.pid + "/target-blueprint/render";
+  var head = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+    el("b", { text: "Target Blueprint — the regime after Phase 3" }, []),
+    el("div", { class: "dim", style: "font-size:12px; margin-top:4px;",
+      text: "The Derived Blueprint plus the ordered, finalized operations that cleaned (and, in redesign, reshaped) it — each with the human disposition that approved it. Element tables live in the Derived Blueprint; provision-level accountability in the Crosswalk (Align)." }, [])
+  ]);
+  pane.appendChild(head);
+  fetch(url).then(function (res) {
+    if (res.status === 409) {
+      pane.appendChild(el("div", { class: "dim", text: "No ratified Target Blueprint yet — complete and ratify the Refactor (or Redesign) pass, then it appears here." }, []));
+      return null;
+    }
+    return res.text();
+  }).then(function (htmlText) {
+    if (!htmlText) return;
+    var openA = el("a", { class: "doclink", text: "Open Target Blueprint →" }, []);
+    openA.href = url; openA.target = "_blank";
+    var dlA = dlDoc(url, state.pid + "-target-blueprint.html");
+    var sb = el("button", { text: "Generate executive summary", style: "font-size:11.5px;", onclick: function () {
+      sb.disabled = true; sb.textContent = "summarizing… (~1 min, advisory only)";
+      api("/api/programs/" + state.pid + "/target-blueprint/summarize", "POST", {})
+        .then(function () { renderTarget(); })
+        .catch(function (e) { showError(e.message); sb.disabled = false; sb.textContent = "Generate executive summary"; });
+    } }, []);
+    head.appendChild(el("div", { style: "margin-top:6px;" }, [openA, dlA, sb]));
+    var frame = el("iframe", { style: "width:100%; height:72vh; border:1px solid var(--line); border-radius:8px;" }, []);
+    frame.srcdoc = htmlText;
+    pane.appendChild(frame);
+  }).catch(function (e) { pane.appendChild(el("div", { class: "err", text: e.message }, [])); });
+}
+
+/* ---------------- align tab (Phase 4 spine: crosswalk + audit) ---------------- */
+
+function renderAlign() {
+  var pane = $("pane-align"); pane.innerHTML = "";
+  if (!state.pid) { pane.appendChild(el("div", { class: "dim", text: "Select a program first." }, [])); return; }
+  api("/api/programs/" + state.pid + "/crosswalk").then(function (cw) {
+    var c = cw.counts;
+    pane.appendChild(el("div", { style: "margin-bottom:8px;" }, [
+      el("b", { text: "Align pass — accountability spine (Phase 4, P4.3–P4.5)" }, []),
+      (function () { var a = el("a", { class: "doclink", text: "Open Crosswalk →" }, []);
+        a.href = "/api/programs/" + state.pid + "/crosswalk/render"; a.target = "_blank"; return a; })(),
+      dlDoc("/api/programs/" + state.pid + "/crosswalk/render", state.pid + "-crosswalk.html")
+    ]));
+    pane.appendChild(el("div", { class: "dim", style: "font-size:12px; margin-bottom:8px;",
+      text: "Every legacy provision accounted for exactly once. This is a working paper — where each provision went in the Target Blueprint. Drafting the consolidated instruments themselves (P4.2) is a separate, later step." }, []));
+
+    var head = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:9px 12px; margin-bottom:10px;" }, [
+      el("b", { text: cw.mode + " · " + cw.legacy.length + " legacy provisions · " + cw.trace_size + " finalized operations" }, []),
+      el("div", { style: "margin-top:5px;" }, [
+        el("span", { class: "badge", text: c.subsumed + " subsumed" }, []),
+        el("span", { class: "badge", text: c.repealed + " repealed" }, []),
+        el("span", { class: "badge", text: c.retained + " retained" }, [])
+      ])
+    ]);
+    pane.appendChild(head);
+
+    // effect-class audit + invariants (the heart of P4.5)
+    var ab = el("div", { style: "border:1px solid " + (cw.audit.pass ? "var(--line)" : "var(--warn)") + "; border-radius:8px; padding:8px 11px; margin-bottom:10px;" }, [
+      el("b", { text: "Effect-class audit & invariants (P4.5) — " + (cw.audit.pass ? "PASS" : "FAILING") }, [])]);
+    cw.audit.checks.forEach(function (ck) {
+      ab.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;",
+        text: (ck.status === "pass" ? "✓ " : ck.status === "warn" ? "△ " : "✗ ") + ck.name + " — " + ck.details }, []));
+    });
+    pane.appendChild(ab);
+
+    // deviation register (introductions)
+    var db = el("div", { style: "border:1px solid var(--warn); border-radius:8px; padding:8px 11px; margin-bottom:10px;" }, [
+      el("b", { text: "Deviation Register — introduced content (P4.4): " + cw.introductions.length } , [])]);
+    if (!cw.introductions.length) {
+      db.appendChild(el("div", { class: "dim", style: "font-size:11.5px;", text: "none — no content introduced beyond the legacy provisions" }, []));
+    } else {
+      cw.introductions.forEach(function (i) {
+        db.appendChild(el("div", { class: "dim", style: "font-size:11.5px; margin-top:3px;",
+          text: i.op_id + " (" + i.effect_class + (i.objective_hook ? ", hook " + i.objective_hook : "") + "): " + i.proposal.slice(0, 200) }, []));
+      });
+    }
+    pane.appendChild(db);
+
+    if (cw.dangling_targets.length) {
+      pane.appendChild(el("div", { class: "err", text: cw.dangling_targets.length + " operation targets do not resolve to a manifest item — see audit." }, []));
+    }
+
+    // per-family reverse view
+    pane.appendChild(el("div", { style: "margin:10px 0 6px 0;" }, [el("b", { text: "Target Blueprint families ← source provisions (P4.3 reverse)" }, [])]));
+    cw.reverse.forEach(function (f) {
+      var box = el("div", { style: "border:1px solid var(--line); border-radius:8px; padding:7px 10px; margin-bottom:5px;" }, [
+        el("b", { text: f.family }, []),
+        el("span", { class: "dim", text: "  " + f.source_count + " source provisions · " + f.operations.length + " shaping operations" }, [])
+      ]);
+      pane.appendChild(box);
+    });
+  }).catch(function (e) {
+    pane.appendChild(el("div", { class: "dim", text: e.message }, []));
+  });
+}
+
+/* ---------------- tabs & wiring ---------------- */
+
+function applyTabVisibility(t) {
+  function set(id, show) { var e = $(id); if (e) e.style.display = show ? "" : "none"; }
+  set("tab-overview", true); set("tab-purpose", true); set("tab-setup", true);
+  set("tab-corpus", !!(t && t.corpus));
+  set("tab-blueprint", !!(t && t.derived));
+  set("tab-refactor", !!(t && t.refactor));
+  set("tab-redesign", !!(t && t.redesign));
+  set("tab-target", !!(t && t.target));
+  set("tab-align", !!(t && t.align));
+}
+
+var TAB_HINTS = {
+  overview: "The whole project at a glance — what each step produced, links to open every document, and the log of human decisions.",
+  purpose: "What this project is for, agreed up front: is it a cleanup or a reshape, what is in scope, and the decision it supports.",
+  corpus: "The exact, frozen set of source rules this project works from — locked so the analysis can't shift onto other sources.",
+  blueprint: "The rulebook as it actually is, read and structured by AI: every duty and definition, contradictions kept, quotes checked against the source.",
+  refactor: "Proposed clean-ups you decide one at a time; each is labeled by its effect, and anything that would change the law is set aside, not done here.",
+  redesign: "Proposed changes that must each name an adopted objective they serve; only the responsible official signs them off.",
+  target: "The regime after your decisions: the blueprint plus the approved changes, and an honest list of what was left undecided.",
+  align: "Where every original rule ended up — merged, repealed, or kept — with a check that a cleanup did not change what the law requires.",
+  setup: "Choose the models this program uses for each task, then lock them — that makes it a ratified decision (required before you can freeze the corpus). What actually ran shows in the Record panel."
+};
+
+function showTab(which) {
+  var th = $("tabhint");
+  if (TAB_HINTS[which]) {
+    th.innerHTML = "";
+    th.appendChild(document.createTextNode(TAB_HINTS[which]));
+    var a = el("a", { text: "Full reading guide ↗", style: "white-space:nowrap;" }, []);
+    a.href = "/reading-guide.html"; a.target = "_blank"; th.appendChild(a);
+    th.style.display = "";
+  } else { th.style.display = "none"; }
+  ["overview", "purpose", "corpus", "blueprint", "refactor", "redesign", "target", "align", "setup"].forEach(function (t) {
+    $("tab-" + t).className = which === t ? "on" : "";
+    $("pane-" + t).classList.toggle("hidden", which !== t);
+  });
+  if (which === "overview") renderOverview();
+  if (which === "corpus") renderCorpus();
+  if (which === "blueprint") renderBlueprint();
+  if (which === "refactor") renderRefactor();
+  if (which === "redesign") renderRedesign();
+  if (which === "target") renderTarget();
+  if (which === "align") renderAlign();
+  if (which === "setup") renderModels();
+  renderLedger(which);      // the read-only ledger re-scopes to this tab
+  setTerminal(which);       // the terminal's context label follows the tab
+}
+
+var LEDGER_PHASES = { overview: 1, purpose: 1, corpus: 1, blueprint: 1, refactor: 1, redesign: 1, target: 1, setup: 1 };
+
+function renderLedger(which) {
+  var body = $("ledger-body"), scope = $("ledger-scope");
+  var phase = LEDGER_PHASES[which] ? which : "overview";
+  if (scope) scope.textContent = phase;
+  if (!state.pid) { body.innerHTML = ""; body.appendChild(el("div", { class: "dim", text: "Select a program." }, [])); return; }
+  api("/api/programs/" + state.pid + "/ledger/" + phase).then(function (l) {
+    body.innerHTML = "";
+    // Decisions
+    var dh = el("div", { class: "ledsec" }, [el("span", { text: "Decisions (" + l.decisions.length + ")" }, [])]);
+    if (l.decisions.length) {
+      dh.appendChild(dlButton(state.pid + "-" + phase + "-decisions.csv", "text/csv", function () {
+        return toCsv(l.decisions.map(function (d) { var w = d.decided_by || {}; return {
+          entry_id: d.entry_id, timestamp: d.timestamp, type: d.type, decided_by: w.name || "",
+          role: w.role || w.capacity || "", decision: d.decision || "", rationale: d.rationale || "" }; }),
+          ["entry_id", "timestamp", "type", "decided_by", "role", "decision", "rationale"]);
+      }, "Download decisions CSV"));
+    }
+    body.appendChild(dh);
+    if (l.decisions.length) {
+      l.decisions.slice().reverse().forEach(function (d) {
+        var w = d.decided_by || {};
+        body.appendChild(el("div", { class: "ledcard" }, [
+          el("div", {}, [el("span", { class: "badge", text: d.entry_id || "" }, []),
+            el("span", { class: "badge awaiting", style: "margin-left:4px;", text: d.type || "" }, [])]),
+          el("div", { style: "margin-top:3px;", text: d.decision || "" }, []),
+          el("div", { class: "dim", style: "font-size:11px; margin-top:1px;", text: (w.name || "?") + " (" + (w.role || w.capacity || "?") + ")" + (d.rationale ? " — " + d.rationale : "") }, [])
+        ]));
+      });
+    } else { body.appendChild(el("div", { class: "dim", style: "font-size:12px;", text: "No decisions in this phase yet." }, [])); }
+    // Models used
+    body.appendChild(el("div", { class: "ledsec", text: "Models used (" + l.models.length + ")" }, []));
+    if (l.models.length) {
+      l.models.forEach(function (m) {
+        body.appendChild(el("div", { class: "ledcard" }, [
+          el("b", { text: TASK_LABELS[m.task] || m.task }, []),
+          el("div", { class: "dim", style: "font-size:11px; margin-top:1px;", text: m.model + " · " + m.calls + " call" + (m.calls === 1 ? "" : "s") + " · $" + (m.cost || 0).toFixed(4) }, [])
+        ]));
+      });
+    } else { body.appendChild(el("div", { class: "dim", style: "font-size:12px;", text: "No model runs in this phase yet." }, [])); }
+    // Conversation
+    body.appendChild(el("div", { class: "ledsec", text: "Conversation (" + l.conversation.length + ")" }, []));
+    if (l.conversation.length) {
+      l.conversation.forEach(function (c) {
+        body.appendChild(el("div", { class: "ledconv" }, [
+          el("div", { class: "dim", style: "font-size:10px; text-transform:uppercase; letter-spacing:.05em;", text: c.role + (c.source ? " · " + c.source : "") }, []),
+          el("div", { text: c.content || "" }, [])
+        ]));
+      });
+    } else { body.appendChild(el("div", { class: "dim", style: "font-size:12px;", text: "No conversation in this phase." }, [])); }
+  }).catch(function (e) { body.innerHTML = ""; body.appendChild(el("div", { class: "dim", style: "font-size:12px;", text: "—" }, [])); });
+}
+
+function setTerminal(which) {
+  var lbl = $("term-label"), sub = $("term-sub"), box = $("msgbox");
+  if (which === "corpus") {
+    state.termMode = "discovery";
+    lbl.textContent = "Source discovery"; sub.textContent = "answer to sharpen the search";
+    box.placeholder = "Your answer… (or “skip”)";
+    if (state.pid) startDiscovery(); else renderDisco();
+  } else {
+    state.termMode = "interview";
+    lbl.textContent = "Interview";
+    sub.textContent = (which === "purpose" || which === "overview")
+      ? (state.complete ? "interview complete" : "answer in the box below")
+      : "the Phase 0 interview";
+    box.placeholder = "Your answer…";
+    renderMsgs(chatHistory, false);
+  }
+}
+
+$("newbtn").addEventListener("click", createProgram);
+$("newname").addEventListener("keydown", function (e) { if (e.key === "Enter") createProgram(); });
+$("sendbtn").addEventListener("click", send);
+$("msgbox").addEventListener("keydown", function (e) {
+  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); }
+});
+$("tab-overview").addEventListener("click", function () { showTab("overview"); });
+function applyTheme(light) {
+  document.body.classList.toggle("light", light);
+  var lbl = $("theme-label");
+  if (lbl) lbl.textContent = light ? "☀ Light mode" : "☾ Dark mode";
+}
+(function () {
+  var light = false;
+  try { light = localStorage.getItem("wb-theme") === "light"; } catch (e) {}
+  $("theme-mode").checked = light;
+  applyTheme(light);
+})();
+$("theme-mode").addEventListener("change", function () {
+  applyTheme(this.checked);
+  try { localStorage.setItem("wb-theme", this.checked ? "light" : "dark"); } catch (e) {}
+});
+$("tab-purpose").addEventListener("click", function () { showTab("purpose"); });
+$("tab-corpus").addEventListener("click", function () { showTab("corpus"); });
+$("tab-blueprint").addEventListener("click", function () { showTab("blueprint"); });
+$("tab-refactor").addEventListener("click", function () { showTab("refactor"); });
+$("tab-redesign").addEventListener("click", function () { showTab("redesign"); });
+$("tab-target").addEventListener("click", function () { showTab("target"); });
+$("tab-align").addEventListener("click", function () { showTab("align"); });
+$("tab-setup").addEventListener("click", function () { showTab("setup"); });
+Array.prototype.forEach.call(document.querySelectorAll(".lsec-head"), function (h) {
+  h.addEventListener("click", function () {
+    var body = $("lsec-" + h.getAttribute("data-sec"));
+    body.classList.toggle("hidden");
+    var caret = h.querySelector("span"); if (caret) caret.textContent = body.classList.contains("hidden") ? "▸" : "▾";
+  });
+});
+
+// Drag-resize the terminal (spec/55): adjust the layout's bottom grid row.
+(function () {
+  var handle = $("term-resize"), layout = document.querySelector(".layout"), dragging = false;
+  if (!handle) return;
+  handle.addEventListener("mousedown", function (e) { dragging = true; document.body.classList.add("resizing"); e.preventDefault(); });
+  window.addEventListener("mousemove", function (e) {
+    if (!dragging) return;
+    var h = window.innerHeight - e.clientY;
+    h = Math.max(90, Math.min(Math.round(window.innerHeight * 0.75), h));
+    layout.style.gridTemplateRows = "1fr " + h + "px";
+  });
+  window.addEventListener("mouseup", function () { if (dragging) { dragging = false; document.body.classList.remove("resizing"); } });
+})();
+
+applyTabVisibility(null);
+refreshTop().then(function () {
+  // Deep link from the new interface (/v2): #open=<program>/<tab> opens that program on that tab.
+  var m = /^#open=([a-z0-9][a-z0-9_-]*)(?:\/([a-z]+))?$/.exec(location.hash || "");
+  if (m && state.programs.indexOf(m[1]) >= 0) {
+    selectProgram(m[1]);
+    if (m[2] && $("tab-" + m[2])) showTab(m[2]);
+  }
+}).catch(function (e) { showError("Could not reach the Lex Balanus API: " + e.message); });
+</script>
+</body>
+</html>

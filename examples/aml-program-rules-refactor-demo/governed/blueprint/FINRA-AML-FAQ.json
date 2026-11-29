@@ -1,0 +1,351 @@
+{
+  "item_id": "FINRA-AML-FAQ",
+  "nothing_in_scope": false,
+  "objectives": [
+    {
+      "text": "[FINRA text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "[FINRA text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "OBL-1",
+      "actor": "firm (FINRA member broker-dealer)",
+      "modality": "must",
+      "action": "develop and implement a written AML compliance program, approved in writing by a member of senior management, reasonably designed to achieve and monitor ongoing compliance with the Bank Secrecy Act and implementing regulations",
+      "trigger": "firm is a FINRA member subject to FINRA Rule 3310",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-2",
+      "actor": "firm",
+      "modality": "must",
+      "action": "establish and implement policies and procedures that can be reasonably expected to detect and cause the reporting of suspicious transactions",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-3",
+      "actor": "firm",
+      "modality": "must",
+      "action": "establish and implement policies, procedures, and internal controls reasonably designed to achieve compliance with the Bank Secrecy Act and implementing regulations",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-4",
+      "actor": "firm",
+      "modality": "must",
+      "action": "provide for annual (calendar-year basis) independent testing for compliance, conducted by member personnel or a qualified outside party",
+      "trigger": null,
+      "threshold": "annual, calendar-year basis; biennial for qualifying firms",
+      "exceptions": [
+        "If the firm does not execute transactions with customers or otherwise hold customer accounts or act as an introducing broker with respect to customer accounts (e.g. engages solely in proprietary trading or conducts business only with other broker-dealers), the independent testing is required every two years (on a calendar-year basis)"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-5",
+      "actor": "firm",
+      "modality": "must",
+      "action": "designate and identify to FINRA (by name, title, mailing address, e-mail address, telephone number, and facsimile number) an individual or individuals responsible for implementing and monitoring the day-to-day operations and internal controls of the program",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-6",
+      "actor": "member",
+      "modality": "must",
+      "action": "review and, if necessary, update the information regarding a change to its AML compliance person, and verify such information",
+      "trigger": "a change to the firm's AML compliance person information; and, separately, the end of each calendar year",
+      "threshold": "within 30 days following the change; verification within 17 business days after the end of each calendar year",
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-7",
+      "actor": "firm",
+      "modality": "must",
+      "action": "provide ongoing training for appropriate personnel",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-8",
+      "actor": "firm",
+      "modality": "must",
+      "action": "include appropriate risk-based procedures for conducting ongoing customer due diligence, including understanding the nature and purpose of customer relationships to develop a customer risk profile, and conducting ongoing monitoring to identify and report suspicious transactions and, on a risk basis, maintain and update customer information including beneficial ownership information for legal entity customers",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-9",
+      "actor": "all broker-dealers",
+      "modality": "must",
+      "action": "be subject to (comply with) the Bank Secrecy Act, with no exceptions",
+      "trigger": "status as a broker-dealer",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-10",
+      "actor": "firm",
+      "modality": "should",
+      "action": "tailor its AML compliance program to fit its business and risks, considering factors such as size, location, business activities, the types of accounts maintained, and the types of transactions in which customers engage",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-11",
+      "actor": "member of senior management",
+      "modality": "should",
+      "action": "[FINRA text not redistributed. See the source.]",
+      "trigger": "a subsequent material change to the AML program",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-12",
+      "actor": "new senior management",
+      "modality": "should",
+      "action": "re-approve the AML program",
+      "trigger": "a change in senior management",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-13",
+      "actor": "member",
+      "modality": "must",
+      "action": "provide to FINRA the name, title, mailing address, email address, telephone number, and facsimile number of the AML compliance person",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-14",
+      "actor": "firm",
+      "modality": "must",
+      "action": "update designated AML compliance person contact information via Contacts in Firm Gateway promptly, and in any event no later than 30 days following any change; and review and, if necessary, update required contact information within 17 business days after the end of each calendar year",
+      "trigger": "change in contact information; end of calendar year",
+      "threshold": "no later than 30 days following change; 17 business days after end of each calendar year",
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "AML compliance program",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "senior management",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "qualified outside party",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "material changes",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "AML compliance person",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "associated persons (as applied to the AML compliance person)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "description": "FINRA Rule 3310 program obligations are grounded in, and required to achieve compliance with, the Bank Secrecy Act and its implementing regulations.",
+      "references": [
+        "Bank Secrecy Act",
+        "FINRA Rule 3310"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "The obligation to review/update AML compliance person contact information under FINRA Rule 3310.02 is performed in the manner prescribed by, and cross-referenced to, FINRA Rule 4517.",
+      "references": [
+        "FINRA Rule 3310.02",
+        "FINRA Rule 4517"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "notes": "Ratified scope for this item is limited to the FINRA Rule 3310 'pillars' program-establishment obligations (Q1-3) and the designation/contact-reporting obligations for the AML compliance person (Q4-5, and cross-referenced Rule 4517 duties), which are program-establishment matters. The FAQ's Customer Identification Program section (Q6-19) is treated as CDD operational-duty coordination layer and excluded from obligation extraction; the Suspicious Activity Reporting section (Q20-22) is treated as SAR operational-duty coordination layer and excluded; the OFAC section (Q23) is treated as a sanctions boundary regime and excluded. Modalities are preserved exactly as given in the text even where they vary within the same pillar list (e.g., 'requires'/'must' for the six Rule 3310 program elements vs. 'should' for senior-management (re)approval of material changes in Q3), without harmonizing the apparent inconsistency between the mandatory framing of Rule 3310 and the 'should' language used for re-approval duties. Q4's clarification that the AML compliance person need not be a registered principal is not itself a duty and was not extracted as an obligation row."
+}

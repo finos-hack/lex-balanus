@@ -1,0 +1,208 @@
+{
+  "item_id": "FINRA-RN-09-60",
+  "nothing_in_scope": false,
+  "objectives": [
+    {
+      "text": "[FINRA text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "OB-3310-01",
+      "actor": "each member firm",
+      "modality": "must",
+      "action": "develop and implement a written AML program that is [FINRA text not redistributed. See the source.]",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OB-3310-02",
+      "actor": "member firm's written AML program",
+      "modality": "must",
+      "action": "be approved, in writing, by a member of senior management",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OB-3310-03",
+      "actor": "member firm",
+      "modality": "must",
+      "action": "provide for annual (on a calendar-year basis) independent testing for compliance, conducted by member firm personnel or by a qualified outside party",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [
+        "a member firm that does not execute transactions for customers or otherwise hold customer accounts or act as an introducing broker with respect to customer accounts may conduct its independent tests every two years (on a calendar-year basis)"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OB-3310-04",
+      "actor": "member firm (AML program testing)",
+      "modality": "must_not",
+      "action": "conduct AML program testing by personnel with an interest in the outcome of the testing (the NASD IM-3011-1 exception permitting testing by persons who report to the AML compliance person or persons performing the functions being tested is not retained)",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "FINRA Rule 3310",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Bank Secrecy Act (BSA)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Financial Crimes Enforcement Network (FinCEN)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "member firm",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "introducing broker",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "independent testing provision of the BSA",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "description": "FINRA Rule 3310 adopts NASD Rule 3011 (AML Compliance Program) without substantive change and adopts NASD IM-3011-1 (subject to certain amendments) and NASD IM-3011-2 as supplementary material; it also deletes Incorporated NYSE Rule 445 (AML Compliance Program) in its entirety as duplicative.",
+      "references": [
+        "NASD Rule 3011",
+        "NASD IM-3011-1",
+        "NASD IM-3011-2",
+        "Incorporated NYSE Rule 445"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "The AML program must be reasonably designed to achieve and monitor compliance with the Bank Secrecy Act and the implementing regulations promulgated by the Department of the Treasury; FinCEN administers the BSA and its implementing regulations.",
+      "references": [
+        "Bank Secrecy Act (BSA)",
+        "Department of the Treasury implementing regulations",
+        "FinCEN"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "FINRA Rule 3310 was approved by the SEC via Exchange Act Release No. 60645 (September 10, 2009), File No. SR-FINRA-2009-039, as part of the Consolidated FINRA Rulebook.",
+      "references": [
+        "Exchange Act Release No. 60645",
+        "File No. SR-FINRA-2009-039",
+        "74 FR 47630"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "notes": "Only FINRA Rule 3310 (Anti-Money Laundering Compliance Program) falls within the ratified scope (AML/CFT program-establishment 'pillars' obligations for broker-dealers under the FINRA SRO layer). The other ten consolidated rules described in this notice (Rules 2124, 2150, 2220, 2262, 2264, 2269, 4370, 5230, 5250, 5260) concern net transactions, customer funds, options communications, disclosures, margin, business continuity, market-making payments, and trading halts, which are outside the AML program-establishment scope and were excluded. This source is an SRO guidance/rule-approval notice (evidence role sro_guidance) that summarizes Rule 3310 rather than reproducing the rule text; obligations are extracted as the notice states them. The notice describes the annual independent testing as required and permits a biennial alternative for certain firms — extracted as written."
+}

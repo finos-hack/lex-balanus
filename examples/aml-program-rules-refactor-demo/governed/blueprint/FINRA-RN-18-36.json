@@ -1,0 +1,303 @@
+{
+  "item_id": "FINRA-RN-18-36",
+  "nothing_in_scope": false,
+  "objectives": [
+    {
+      "text": "[FINRA text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "O1",
+      "actor": "each capital acquisition broker",
+      "modality": "must",
+      "action": "develop and implement a [FINRA text not redistributed. See the source.]",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "O2",
+      "actor": "each capital acquisition broker's anti-money laundering program",
+      "modality": "must",
+      "action": "be approved, in writing, by a member of senior management",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "O3",
+      "actor": "capital acquisition broker (via the AML program required by CAB Rule 331)",
+      "modality": "must",
+      "action": "[FINRA text not redistributed. See the source.] ([FINRA text not redistributed. See the source.]) and provide prompt notification to FINRA regarding any change in such designation(s)",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "O4",
+      "actor": "capital acquisition broker (via the AML program required by CAB Rule 331)",
+      "modality": "must",
+      "action": "[FINRA text not redistributed. See the source.]",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "O5",
+      "actor": "capital acquisition broker (via the AML program required by CAB Rule 331)",
+      "modality": "must",
+      "action": "[FINRA text not redistributed. See the source.] [FINRA text not redistributed. See the source.] (ii) Conducting ongoing monitoring to identify and report suspicious transactions and, on a risk basis, to maintain and update customer information",
+      "trigger": null,
+      "threshold": "at a minimum",
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "O6",
+      "actor": "CABs",
+      "modality": "must",
+      "action": "continue to comply with the requirements of CAB Rule 331 (FinCEN's CDD Rule does not change those requirements)",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "capital acquisition broker (CAB)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "CDD Rule",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "customer due diligence (four components identified by FinCEN)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "fifth pillar",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "beneficial owner",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "legal entity customer",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "covered financial institution",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Bank Secrecy Act (BSA)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "customer risk profile",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "description": "CAB Rule 331 was amended for the same reasons FINRA amended FINRA Rule 3310, to reflect FinCEN's adoption of the CDD Rule; the amendments incorporate the ongoing customer due diligence 'fifth pillar' to conform to the CDD Rule.",
+      "references": [
+        "FINRA Rule 3310",
+        "CAB Rule 331",
+        "CDD Rule"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "FinCEN is authorized to impose AML program requirements on financial institutions and to require them to maintain procedures to ensure compliance with the BSA and associated regulations, per 31 U.S.C. 5318(h)(2) and (a)(2).",
+      "references": [
+        "31 U.S.C. 5318(h)(2)",
+        "31 U.S.C. 5318(a)(2)"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "The CDD Rule's ongoing CDD requirement for CABs is stated as codifying existing expectations under the BSA, not imposing new requirements; broker-dealers must continue to comply with FINRA rules notwithstanding differences between the CDD Rule and FINRA rules.",
+      "references": [
+        "CDD Rule",
+        "BSA",
+        "FINRA rules"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "The ongoing customer due diligence requirement for CABs' AML programs derives from FinCEN's CDD Rule which amends the minimum regulatory requirements, with reference to 31 CFR §1023.210 (the broker-dealer AML program rule).",
+      "references": [
+        "31 CFR §1023.210",
+        "CDD Rule"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": false
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Regulatory Notice 17-40 (Nov. 2017) provided guidance on FINRA Rule 3310 obligations in light of the CDD Rule, and Regulatory Notice 18-19 (May 3, 2018) announced amendments to FINRA Rule 3310.",
+      "references": [
+        "Regulatory Notice 17-40",
+        "Regulatory Notice 18-19",
+        "FINRA Rule 3310"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "notes": "This is FINRA SRO guidance (evidence role: sro_guidance) announcing an amendment; the operative obligations are found in the Attachment A amended text of CAB Rule 331. Paragraphs (a) through (c) of CAB Rule 331 are marked 'No change' and their full text is not reproduced in this source, so only the reproduced duties (d), (e), (f), the chapeau, and senior-management approval are extracted; (a)-(c) content is not available here. The source frames the fifth-pillar provisions as 'not new' merely codifying existing expectations, while simultaneously being 'a new requirement'/'new \"fifth pillar\"' — this tension is preserved as written. CAB status is elective; CAB Rule 331 applies only to member firms that elect the CAB rule set, which is preserved as the text's own framing. Modality: chapeau uses 'shall develop and implement' -> must, and 'must, at a minimum' governs the enumerated elements -> must for O3-O5."
+}

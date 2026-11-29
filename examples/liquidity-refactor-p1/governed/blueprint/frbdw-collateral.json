@@ -1,0 +1,348 @@
+{
+  "item_id": "frbdw-collateral",
+  "nothing_in_scope": false,
+  "objectives": [
+    {
+      "text": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "frbdw-collateral-OBL-1",
+      "actor": "Institutions (pledging institutions)",
+      "modality": "should",
+      "action": "contact their local Reserve Bank to discuss specific questions regarding collateral valuation and margining",
+      "trigger": "specific questions regarding collateral valuation and margining",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "frbdw-collateral-OBL-2",
+      "actor": "Depository institutions",
+      "modality": "should",
+      "action": "contact their local Reserve Bank with questions about their pledged collateral",
+      "trigger": "questions about pledged collateral",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "frbdw-collateral-OBL-3",
+      "actor": "Reserve Banks",
+      "modality": "conditional",
+      "action": "apply an additional margin to the collateral value of pledged collateral",
+      "trigger": "depository institution is borrowing under the secondary credit program",
+      "threshold": null,
+      "exceptions": [
+        "other than U.S. Treasury and Agency securities"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "frbdw-collateral-OBL-4",
+      "actor": "Reserve Bank",
+      "modality": "conditional",
+      "action": "assign zero collateral value to a security",
+      "trigger": "a price is unavailable from external vendors for that security",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "frbdw-collateral-OBL-5",
+      "actor": "Reserve Banks",
+      "modality": "conditional",
+      "action": "assign zero collateral value to a pledged loan",
+      "trigger": "a loan's value or its margin cannot be determined due to missing information about a pledged loan, or any other reason",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "frbdw-collateral-OBL-6",
+      "actor": "Reserve Banks",
+      "modality": "conditional",
+      "action": "make general assumptions when determining a loan's value or its margin",
+      "trigger": "information about a loan is not available",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "frbdw-collateral-OBL-7",
+      "actor": "In-scope institution",
+      "modality": "must_not",
+      "action": "become (revert to) an out-of-scope institution",
+      "trigger": "the institution has voluntarily become an in-scope institution",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "depository institution / pledging institution / institution",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Reserve Bank",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "in-scope institution",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "out-of-scope institution",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "minimal risk rating / normal risk rating",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Call Report",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Margins",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "secondary credit program",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "discount window programs",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "overdraft credit capacity / Payment System Risk",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "description": "The Discount Window Loan Types and Call Report Mapping Table cross-references collateral categories to report codes on the FFIEC 031/041/051 Call Report, the FBO FFIEC 002 Call Report, and the NCUA Call Report — linking Fed discount-window collateral operations to the Call Report reporting instrument named in the ratified scope.",
+      "references": [
+        "Loan Types and Call Report Mapping Table (Pledging Collateral section)",
+        "FFIEC 031/041/051 Call Report",
+        "FBO FFIEC 002 Call Report",
+        "NCUA Call Report"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "In-scope institution status is defined by cross-reference to Regulation Y / Regulation K / Regulation YY holding-company and foreign banking organization definitions in the Code of Federal Regulations.",
+      "references": [
+        "12 CFR 201.2(c)(1)",
+        "12 CFR 225.2(e)",
+        "12 CFR 225.2(c)(1)",
+        "12 CFR 225.81",
+        "12 CFR 252.2(y)",
+        "12 CFR 211.21(o)(1)"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "The Collateral pages sit alongside, and are governed in conjunction with, Operating Circular 10 (Lending) and the Federal Reserve Act as the guidelines for discount window lending.",
+      "references": [
+        "[Federal Reserve Banks text not redistributed. See the source.]",
+        "[Federal Reserve Banks text not redistributed. See the source.]",
+        "OC-10 Agreements"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Collateral value determined under this page also feeds into overdraft credit capacity determinations under the Payment System Risk framework, referenced as a separate guideline area on the same site.",
+      "references": [
+        "Payment System Risk"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Historical versions of the margins tables are maintained on a separate Historical Collateral Margins Tables page, referenced from this page.",
+      "references": [
+        "Historical Collateral Margins Tables page"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "notes": "This source is purely a Federal Reserve Discount Window collateral eligibility/valuation/margin operational specification; it does not itself mention the FHLB, discount-window stigma, or the timing/granularity of FR 2052a liquidity reporting. It is retained in scope only as the Fed-side collateral/operational rulebook (margins, in-scope/out-of-scope institution categories, valuation methodology) that the ratified scope contemplates mapping against FHLB collateral/operational rules for interoperability gaps, and because it contains one explicit cross-reference to the Call Report (FFIEC 031/041/051, FBO FFIEC 002, NCUA) named in the scope's reporting-instrument list. Per the fidelity rule, the extensive numeric margin tables (securities and loan valuation percentages by duration/maturity bucket) are administrative data, not verbal obligations/definitions, and were not converted into obligation rows; the 'should' phrasing for institution-Reserve Bank contact is preserved as non-mandatory exactly as written, alongside the more categorical 'will'/'cannot' language used elsewhere in the same document, without harmonizing the differing modal registers."
+}

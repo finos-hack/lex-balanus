@@ -1,0 +1,31 @@
+# Runs the offline test suite on every push and pull request. No model calls,
+# no secrets: model traffic is simulated (see workbench-app/tests).
+# Contributions also need a DCO sign-off on every commit (see CONTRIBUTING.md);
+# FINOS checks that with its DCO bot.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        working-directory: workbench-app
+        run: pip install -e ".[dev]"
+      - name: Test (make check)
+        working-directory: workbench-app
+        run: make check

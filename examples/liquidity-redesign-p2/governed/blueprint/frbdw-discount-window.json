@@ -1,0 +1,338 @@
+{
+  "item_id": "frbdw-discount-window",
+  "nothing_in_scope": false,
+  "objectives": [
+    {
+      "text": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "text": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "OBL-1",
+      "actor": "Depository institution (borrower)",
+      "modality": "must",
+      "action": "secure/collateralize discount window advances to the satisfaction of the Reserve Bank",
+      "trigger": "receipt of a discount window advance",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-2",
+      "actor": "Board of Governors of the Federal Reserve System / Reserve Banks",
+      "modality": "must",
+      "action": "obtain Board of Governors approval, in consultation with the Secretary of the Treasury, for emergency credit programs",
+      "trigger": "unusual and exigent circumstances",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-3",
+      "actor": "Board of Governors of the Federal Reserve System",
+      "modality": "may",
+      "action": "authorize the Reserve Banks to provide credit to institutions that qualify under broad-based eligibility criteria",
+      "trigger": "In unusual and exigent circumstances",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-4",
+      "actor": "Federal Reserve Banks",
+      "modality": "conditional",
+      "action": "limit extending advances to depository institutions",
+      "trigger": "depository institution has fallen below minimum capital standards or received a poor supervisory rating from its federal supervisor",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-5",
+      "actor": "Depository institution (borrower)",
+      "modality": "must",
+      "action": "pay accrued interest on advances to the lending Reserve Bank",
+      "trigger": "at maturity or when repayment of principal on the advance is requested",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-6",
+      "actor": "Reserve Bank (as lender of secondary credit)",
+      "modality": "conditional",
+      "action": "extend secondary credit to meet backup liquidity needs",
+      "trigger": "use is consistent with a timely return to a reliance on market sources of funding or the orderly resolution of a troubled institution",
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-7",
+      "actor": "Depository institution seeking seasonal credit",
+      "modality": "conditional",
+      "action": "qualify for seasonal credit availability",
+      "trigger": "can demonstrate a clear pattern of recurring intra-yearly swings in funding needs",
+      "threshold": "deposits of $500 million or less",
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Discount Window",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Primary credit",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Secondary credit",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Seasonal credit",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "depository institution (eligibility)",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "collateral (pledged, first-priority)",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Emergency Credit",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Reserve Banks",
+      "definition": "[Federal Reserve Banks text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "description": "Cross-reference to statutory and regulatory basis for discount window lending.",
+      "references": [
+        "Section 10B of the Federal Reserve Act",
+        "Regulation A"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Cross-reference to historical guidance on FDICIA's interaction with discount window lending restrictions on undercapitalized institutions.",
+      "references": [
+        "FDICIA and the Discount Window, Federal Reserve Bulletin, November 1994, page 975"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Cross-reference to Collateral Eligibility page for types of assets Reserve Banks accept as collateral.",
+      "references": [
+        "Collateral Eligibility page"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Cross-reference to Collateral Valuation page, including collateral margin tables, for how pledged collateral is valued.",
+      "references": [
+        "Collateral Valuation page"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Cross-reference to Pledging Collateral page explaining the pledging process.",
+      "references": [
+        "Pledging Collateral page"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Eligibility to borrow is defined by reference to the Federal Reserve Act and Regulation D's treatment of reservable transaction accounts and nonpersonal time deposits.",
+      "references": [
+        "Section 19(b)(1)(A) of the Federal Reserve Act",
+        "Regulation D"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Navigation-level cross-reference to lending guideline instrument governing Discount Window operations.",
+      "references": [
+        "[Federal Reserve Banks text not redistributed. See the source.]"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "Navigation-level cross-reference to account relationship guideline instrument.",
+      "references": [
+        "[Federal Reserve Banks text not redistributed. See the source.]"
+      ],
+      "citations": [
+        {
+          "quote": "[Federal Reserve Banks text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "notes": "This source is an operational specification of the Fed's own Discount Window (primary/secondary/seasonal credit, collateral, eligibility, emergency credit) and does not itself mention FHLB rules, discount-window stigma, or Call Report/FR 2052a reporting timing/granularity; it is extracted here solely as the Federal Reserve-side operational baseline evidence against which fragmentation/interoperability with FHLB rules, stigma sources, and reporting-timing defects (to be identified from other corpus items) would later be mapped. Per fidelity rule, wording such as 'may be available,' 'have limitations on,' and 'is due and payable' is preserved as-is even though modality is not always phrased as clear shall/must language; classification into must/conditional above reflects best-fit mapping of the text's own phrasing, not harmonization of substance. No content on Acting Comptroller Hsu, Undersecretary McKernan, or reform proposals appears in this source."
+}

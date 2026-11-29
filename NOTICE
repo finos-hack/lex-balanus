@@ -1,0 +1,27 @@
+Lex Balanus
+Copyright 2026 Anacostia Lab LLC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Written specifications
+  The prose specifications under spec/ (Markdown documents) are licensed under
+  the Creative Commons Attribution 4.0 International License
+  (see spec/LICENSE-CC-BY-4.0.txt). Schemas and code under spec/ are licensed
+  under the Apache License, Version 2.0.
+
+Regulatory source texts in the examples
+  The texts under examples/*/governed/corpus_texts/ are United States
+  government works (statutes, regulations, reporting instructions and agency
+  guidance). They are in the public domain under 17 U.S.C. 105 and are not
+  licensed under the Apache License.
+
+Third-party documents
+  Some example programs rely on documents published by third parties, including
+  FINRA and the Federal Reserve Banks. Those documents are not included in this
+  repository, and quotations from them in the example analyses are replaced by
+  a marker. They are cited by URL in each example's acquisition record. FINRA
+  documents must be downloaded in a browser and uploaded; the others are
+  fetched from their publishers when acquisition runs.
+
+Development
+  This software was developed with the assistance of AI coding tools.

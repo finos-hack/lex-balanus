@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lex-balanus.local/schemas/decision_log_entry.schema.json",
+  "title": "DecisionLogEntry",
+  "description": "One line of a program's append-only decisions.log.jsonl. Every ⚖ action, waiver, and override is one entry.",
+  "type": "object",
+  "required": [
+    "entry_id",
+    "timestamp",
+    "type",
+    "decided_by",
+    "decision",
+    "rationale"
+  ],
+  "properties": {
+    "entry_id": {
+      "type": "string",
+      "pattern": "^(DL|EX-[A-Z]{1,3})-[0-9]{3,}$"
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "ratification",
+        "disposition",
+        "waiver",
+        "scope_election",
+        "mode_election",
+        "model_override",
+        "gate_exception",
+        "manifest_freeze",
+        "exploration_ratification",
+        "other"
+      ]
+    },
+    "artifact": {
+      "type": "string"
+    },
+    "artifact_version": {
+      "type": "string"
+    },
+    "decided_by": {
+      "type": "object",
+      "required": [
+        "name",
+        "role"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "identity_assurance": {
+          "enum": [
+            "self_asserted",
+            "oidc_authenticated"
+          ],
+          "description": "ADR-023. How the decider's identity is known. Absent on entries written before ADR-023: those are self-asserted. Pre-sign-in entries are classified legacy_self_asserted by the spec 51 §10 migration artifact, not rewritten."
+        }
+      }
+    },
+    "decision": {
+      "type": "string"
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normative_flag": {
+      "type": "string"
+    },
+    "basis": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "open_items_at_decision": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exploration": {
+      "type": "string",
+      "description": "Set on entries recorded inside an exploration (ADR-019)"
+    }
+  }
+}

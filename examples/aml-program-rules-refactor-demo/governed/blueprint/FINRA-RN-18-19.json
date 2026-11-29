@@ -1,0 +1,258 @@
+{
+  "item_id": "FINRA-RN-18-19",
+  "nothing_in_scope": false,
+  "objectives": [
+    {
+      "text": "[FINRA text not redistributed. See the source.]",
+      "stated_or_inferred": "stated",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "OBL-1",
+      "actor": "Each member",
+      "modality": "must",
+      "action": "Develop and implement a written anti-money laundering program reasonably designed to achieve and monitor the member's compliance with the requirements of the Bank Secrecy Act and the implementing regulations promulgated thereunder by the Department of the Treasury.",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-2",
+      "actor": "Each member's anti-money laundering program",
+      "modality": "must",
+      "action": "Be approved, in writing, by a member of senior management.",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-3",
+      "actor": "Member (anti-money laundering program)",
+      "modality": "must",
+      "action": "[FINRA text not redistributed. See the source.] ([FINRA text not redistributed. See the source.].",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-4",
+      "actor": "Member (anti-money laundering program)",
+      "modality": "must",
+      "action": "[FINRA text not redistributed. See the source.].",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-5",
+      "actor": "Member (anti-money laundering program)",
+      "modality": "must",
+      "action": "[FINRA text not redistributed. See the source.] understanding the nature and purpose of customer relationships [FINRA text not redistributed. See the source.]; and conducting ongoing monitoring to identify and report suspicious transactions and, on a risk basis, to maintain and update customer information.",
+      "trigger": null,
+      "threshold": null,
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        },
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "obligation_id": "OBL-6",
+      "actor": "Member firms",
+      "modality": "should",
+      "action": "Ensure that their AML programs are updated, as necessary, to comply with the CDD Rule by May 11, 2018.",
+      "trigger": null,
+      "threshold": "by May 11, 2018",
+      "exceptions": [],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "CDD Rule",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "customer due diligence (four components)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "fifth pillar",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "covered financial institution",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "beneficial owners of legal entity customers",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "Bank Secrecy Act (BSA)",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "term": "customer risk profile",
+      "definition": "[FINRA text not redistributed. See the source.]",
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "description": "FINRA Rule 3310 is amended to conform to FinCEN's CDD Rule, which was adopted under the Bank Secrecy Act and its implementing regulations administered by FinCEN.",
+      "references": [
+        "FINRA Rule 3310",
+        "FinCEN CDD Rule",
+        "Bank Secrecy Act (31 U.S.C. 5311, et seq.)"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "FinCEN's authority to impose AML program requirements and require compliance procedures derives from 31 U.S.C. 5318(h)(2) and (a)(2).",
+      "references": [
+        "31 U.S.C. 5318(h)(2)",
+        "31 U.S.C. 5318(a)(2)"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "The CDD Rule Release is published at 81 FR 29397 (May 11, 2016), with technical correcting amendments at 82 FR 45182 (September 28, 2017); the rulemaking originated with 77 FR 13046 (ANPR) and 79 FR 45151 (NPRM).",
+      "references": [
+        "81 FR 29397",
+        "82 FR 45182",
+        "77 FR 13046",
+        "79 FR 45151"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "FINRA previously published Regulatory Notice 17-40 to provide guidance to member firms regarding their obligations under FINRA Rule 3310 in light of the CDD Rule, including the 'fifth pillar' requirement.",
+      "references": [
+        "Regulatory Notice 17-40"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "description": "The amendments were filed for immediate effectiveness with the SEC via Securities Exchange Act Release No. 83154 (File No. SR-FINRA-2018-016).",
+      "references": [
+        "Securities Exchange Act Release No. 83154",
+        "SR-FINRA-2018-016"
+      ],
+      "citations": [
+        {
+          "quote": "[FINRA text not redistributed. See the source.]",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "notes": "This is a FINRA Regulatory Notice (sro_guidance) announcing rule amendments; Attachment A reproduces the amended text of FINRA Rule 3310 with paragraphs (a) through (c) marked 'No change' and thus not reproduced here — their substantive content is unavailable in this source. The rule text uses 'shall' for the general program obligations (extracted as must) and 'must' for the senior-management approval and associated-person requirements. The Notice states the CDD provisions 'are not new and merely codify existing expectations,' an interpretive characterization preserved as written. OBL-6 uses 'should' in the Notice's hortatory guidance, distinct from the rule's mandatory 'shall/must' text. OBL-3's citation was split into two verbatim spans to stay within length limits."
+}
