@@ -1,0 +1,25 @@
+# Render Blueprint for a hosted, password-protected Lex Balanus (docs/HOSTING.md).
+# Secrets are never stored here: Render asks for them when the service is created.
+services:
+  - type: web
+    name: lex-balanus
+    runtime: python
+    plan: standard              # 1 CPU, 2 GB. The smallest plan is too tight for the app.
+    rootDir: workbench-app
+    buildCommand: pip install -e .
+    # One process only: the per-program locks that stop concurrent edits colliding
+    # live in memory. Never add --workers.
+    startCommand: uvicorn --factory workbench.server:create_app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /healthz
+    autoDeploy: false           # deploy deliberately, not on every push
+    disk:
+      name: workbench-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: WORKBENCH_DATA
+        value: /var/data/workbench-data
+      - key: OPENROUTER_API_KEY
+        sync: false             # entered in the Render dashboard
+      - key: WORKBENCH_PASSWORD
+        sync: false             # entered in the Render dashboard

@@ -364,7 +364,7 @@ class ModelRouter:
             "params": task.params,
             "request_id": data.get("id"),
             "timestamp": datetime.now(timezone.utc).isoformat(),
-            "app_commit": os.environ.get("WORKBENCH_COMMIT", "dev"),
+            "app_commit": os.environ.get("WORKBENCH_COMMIT") or os.environ.get("RENDER_GIT_COMMIT") or "dev",
             "registry_version": self.registry.registry_version,
             "prompt_hash": _sha(messages),
             "skill_version": task.skill_version,
