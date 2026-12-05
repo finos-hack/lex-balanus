@@ -14,6 +14,7 @@ Python web service with a persistent disk.
 | The model key on the server only | Set `OPENROUTER_API_KEY` (or your own connection, see `DEPLOYMENT.md`) as a server secret. Browsers never see it. Put a spending limit on the key. |
 | One process | Run a single server process. The locks that stop two people changing the same program at once are held in memory. Different programs run in parallel. |
 | A persistent data folder | Set `WORKBENCH_DATA` to a folder on a persistent disk. On first start the published example programs are copied in. |
+| The new interface first | A hosted copy opens the redesigned interface (`/v2`) at its address. Set `WORKBENCH_HOME=classic` to open the classic one instead; on a laptop the classic interface stays the default unless `WORKBENCH_HOME=v2`. |
 | Public material only | Names typed into the app are not verified, and everything runs on one key. Do not load confidential material. |
 
 ## Render

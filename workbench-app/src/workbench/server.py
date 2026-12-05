@@ -47,7 +47,8 @@ SLUG = re.compile(r"^[a-z0-9][a-z0-9_-]{1,63}$")
 _PROGRAM_PATH = re.compile(r"^/api/programs/([^/]+)")
 PROGRAM_LOCK_WAIT_S = 20  # a quick change waits this long behind a running one, then gets 409
 COMPLETE_MARKER = "[INTERVIEW-COMPLETE]"
-PASSWORD_ENV = "WORKBENCH_PASSWORD"  # hosted use: one shared password in front of the whole app
+PASSWORD_ENV = "WORKBENCH_PASSWORD"
+HOME_ENV = "WORKBENCH_HOME"  # "v2" or "classic": which interface "/" opens  # hosted use: one shared password in front of the whole app
 
 
 def _password_ok(header: Optional[str], password: str) -> bool:
@@ -2229,6 +2230,15 @@ def create_app(root: Optional[str | Path] = None, transport=None, api_key: Optio
                               "refactor_estimate_usd": (round(open_defects * per_defect, 2)
                                                         if open_defects is not None and per_defect else None)}
         return out
+
+    # Which interface "/" opens. Hosted copies (password set) open the redesigned
+    # interface; a local install keeps the classic one at "/" unless WORKBENCH_HOME=v2.
+    home = os.environ.get(HOME_ENV, "").strip().lower() or ("v2" if password else "classic")
+    if home == "v2":
+        @app.get("/", include_in_schema=False)
+        def home_v2():
+            from fastapi.responses import RedirectResponse
+            return RedirectResponse("/v2", status_code=307)
 
     @app.get("/v2", include_in_schema=False)
     def ui_v2():

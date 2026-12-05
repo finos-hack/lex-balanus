@@ -68,3 +68,25 @@ def test_commit_stamp_falls_back_to_render(monkeypatch, registry, ok_transport):
     r = ModelRouter(registry=registry, transport=ok_transport, api_key="k", sleep=lambda s: None)
     _, stamp = r.call("claim_verify", [{"role": "user", "content": "hi"}])
     assert stamp["app_commit"] == "abc1234"
+
+
+def test_hosted_home_opens_new_interface(gated):
+    r = gated.get("/", headers=_auth("s3cret-pw"), follow_redirects=False)
+    assert r.status_code == 307 and r.headers["location"] == "/v2"
+    assert gated.get("/v2", headers=_auth("s3cret-pw")).status_code == 200
+
+
+def test_local_home_stays_classic(approot, monkeypatch):  # noqa: F811
+    for k in ("WORKBENCH_PASSWORD", "RENDER", "WORKBENCH_HOME"):
+        monkeypatch.delenv(k, raising=False)
+    c = TestClient(create_app(root=approot, transport=transport(), api_key="test-key"))
+    r = c.get("/", follow_redirects=False)
+    assert r.status_code == 200 and "text/html" in r.headers["content-type"]
+
+
+def test_home_can_be_set_explicitly(approot, monkeypatch):  # noqa: F811
+    monkeypatch.delenv("WORKBENCH_PASSWORD", raising=False)
+    monkeypatch.delenv("RENDER", raising=False)
+    monkeypatch.setenv("WORKBENCH_HOME", "v2")
+    c = TestClient(create_app(root=approot, transport=transport(), api_key="test-key"))
+    assert c.get("/", follow_redirects=False).headers["location"] == "/v2"
