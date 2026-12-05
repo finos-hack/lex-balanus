@@ -7,10 +7,12 @@ settings endpoints (the per-task toggle).
 """
 from __future__ import annotations
 
+import base64
 import importlib.util
 import json
 import os
 import re
+import secrets
 import threading
 from datetime import datetime, timezone
 from pathlib import Path
@@ -45,6 +47,19 @@ SLUG = re.compile(r"^[a-z0-9][a-z0-9_-]{1,63}$")
 _PROGRAM_PATH = re.compile(r"^/api/programs/([^/]+)")
 PROGRAM_LOCK_WAIT_S = 20  # a quick change waits this long behind a running one, then gets 409
 COMPLETE_MARKER = "[INTERVIEW-COMPLETE]"
+PASSWORD_ENV = "WORKBENCH_PASSWORD"  # hosted use: one shared password in front of the whole app
+
+
+def _password_ok(header: Optional[str], password: str) -> bool:
+    """HTTP Basic check. Any user name; only the password counts."""
+    if not header or not header.lower().startswith("basic "):
+        return False
+    try:
+        decoded = base64.b64decode(header[6:].strip()).decode("utf-8")
+    except Exception:  # noqa: BLE001 — malformed header is just a failed login
+        return False
+    _, _, given = decoded.partition(":")
+    return secrets.compare_digest(given.encode("utf-8"), password.encode("utf-8"))
 
 
 def load_dotenv(root: Path) -> None:
@@ -489,6 +504,29 @@ def create_app(root: Optional[str | Path] = None, transport=None, api_key: Optio
             return await call_next(request)
         finally:
             lock.release()
+
+    # Hosted use (docs/HOSTING.md): a shared password in front of everything but
+    # the health check. Registered after the program-lock middleware so it runs
+    # first. On Render the app refuses to start without one, so a public URL can
+    # never spend the operator's model credits unprotected.
+    password = os.environ.get(PASSWORD_ENV, "")
+    if os.environ.get("RENDER") and not password:
+        raise RuntimeError(
+            f"{PASSWORD_ENV} is not set. A hosted Lex Balanus must be password-protected: "
+            f"add {PASSWORD_ENV} in the service's environment settings.")
+    if password:
+        print("Password protection: on")
+
+        @app.middleware("http")
+        async def require_password(request, call_next):
+            if request.url.path == "/healthz" or _password_ok(request.headers.get("authorization"), password):
+                return await call_next(request)
+            return Response(status_code=401, content="Password required.",
+                            headers={"WWW-Authenticate": 'Basic realm="Lex Balanus", charset="UTF-8"'})
+
+    @app.get("/healthz")
+    def healthz():
+        return {"ok": True}
 
     def _router_call(task_id: str, messages: list[dict], pid: Optional[str] = None):
         # A program's model choices are its ratified policy (spec/55 §4). They are
