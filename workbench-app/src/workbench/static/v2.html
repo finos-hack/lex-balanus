@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -776,7 +776,7 @@ function csv(rows, cols) {
 
 /* theme */
 function applyTheme(t) { if (t) document.documentElement.setAttribute("data-theme", t); else document.documentElement.removeAttribute("data-theme"); }
-applyTheme(store("theme") || "");
+var savedTheme = store("theme"); applyTheme(savedTheme === null ? "light" : savedTheme); // light unless the viewer chose otherwise
 
 /* ---------------- Home ---------------- */
 function viewHome() {
@@ -1874,7 +1874,7 @@ function budgetPane() {
 }
 FORMS["budget"] = function () { var all = store("budget") || {}; var v = parseFloat(val("bud")); if (v > 0) all[S.route.pid] = v; else delete all[S.route.pid]; store("budget", all); render(); };
 function appearancePane() {
-  var t = store("theme") || "";
+  var t = store("theme"); if (t === null) t = "light";
   return '<div class="card"><header><h3>Theme</h3></header><div class="seg" role="group" aria-label="Theme">' + [["", "System"], ["light", "Light"], ["dark", "Dark"]].map(function (x) { return '<button class="' + (t === x[0] ? "on" : "") + '" data-a="theme" data-t="' + x[0] + '">' + x[1] + '</button>'; }).join("") + '</div></div>';
 }
 ACTIONS["theme"] = function (el) { store("theme", el.dataset.t); applyTheme(el.dataset.t); render(); };
