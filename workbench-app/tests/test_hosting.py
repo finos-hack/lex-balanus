@@ -51,7 +51,9 @@ def test_writes_are_gated_too(gated):
 
 def test_health_check_is_open(gated):
     r = gated.get("/healthz")
-    assert r.status_code == 200 and r.json() == {"ok": True}
+    assert r.status_code == 200 and r.json()["ok"] is True
+    from workbench import __version__
+    assert r.json()["version"] == __version__
 
 
 def test_render_refuses_to_start_without_password(approot, monkeypatch):  # noqa: F811
