@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Draft 0.1 — planning aid, not a commitment |
+| **Status** | Draft 0.2 (2026-12-10: added A-3b, Redline, agreed as the next build) — planning aid, not a commitment |
 | **Date** | 2026-07-21 |
 | **Audience** | Program Owner; project working group |
 | **Companions** | `spec/50-v2-backlog.md` (the item catalog) · `spec/51-multi-user-governance-prd.md` (sign-in, roles, access) · `spec/51b-per-user-openrouter-prd.md` (optional per-user OpenRouter) |
@@ -40,6 +40,7 @@ this track is AI-assisted (as all prior milestones were).
 | A-1 | **Second census (C-ADV2)** — independent, diversity-enforced re-extraction of the existing blueprints, diffed against the first (backlog A2) | "How do I know the AI read the corpus right?" | existing Derived Blueprints | S–M |
 | A-2 | **Blueprint self-audit** (backlog A1) — the six-attribute worksheet run against our *own* extraction | "Who audits *your* artifact?" | A-1 helpful, not required | S |
 | A-3 | **Materialize the composite** (backlog B6) — apply the ratified operation trace to produce the target element tables | Turns the Target Blueprint from trace-form into a clean structured object | ratified Target Blueprints | M |
+| A-3b | **Redline output (P4.2a)** — amendment-form drafts per decided defect, with repeals and conforming amendments, in Word tracked changes and a side-by-side table (`spec/56`) | "What exactly do we change, and where?" | ratified Target Blueprints; A-3 helpful, not required | M–L |
 | A-4 | **Consolidated Rulebook drafting (P4.2)** with the fidelity loop — draft → re-distill → diff → deviation register | Completes the last diagram arrow (③ Align → the rulebook itself) | **A-3** (hard prerequisite) | L |
 
 Rationale for this order: A-1 and A-2 harden and validate what already exists and are

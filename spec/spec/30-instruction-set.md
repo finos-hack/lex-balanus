@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | 0.3 — supersedes 0.2 (dual-mode) and 0.1 (refactor-only), which remain in the lex-balanus-spec repository. Versioning per ADR-002: this document does not name product milestones |
+| **Status** | 0.4 — adds P4.2a (Redline, `spec/56`) to 0.3. Supersedes 0.2 (dual-mode) and 0.1 (refactor-only), which remain in the lex-balanus-spec repository. Versioning per ADR-002: this document does not name product milestones |
 | **Layer** | L2 (see `governance/SPEC-HIERARCHY.md`); binds the regulatory profile (`spec/20`) to program execution |
 | **Owner** | Mike Hsu |
 | **Scope** | Distill (①) → Refactor (②a) **or** Redesign (②b) → Align (③) → Reform support (④). The mode is elected per program in Phase 0 and gates everything downstream |
@@ -57,6 +57,7 @@ The rest of this document is the recipe: numbered, precise instructions, so that
 | **Misalignment Register** | Redesign mode only: the typed, cited list of gaps between the Refactored Blueprint and the Mandate (see taxonomy, P3D.2). The redesign analog of the Defect Register. |
 | **Objective hook** | The Mandate objective a redesign move serves. Every `change`-class move MUST carry one; the drafting analog is the blueprint hook (P4.2). |
 | **Consolidated Rulebook** | Redrafted operative materials organized by, and traceable to, the Target Blueprint. |
+| **Redline** | Amendment-form drafts against the Legacy Rulebook: for each finalized Phase-3 operation, the exact current text, proposed text, rationale and citations, plus the repeals and conforming amendments it requires. Derived from the ratified Target Blueprint, never free-hand (`spec/56`, ADR-024). Typed per `schemas/redline_set.schema.json`. |
 | **Defect** | A typed, cited flaw recorded during distillation (see taxonomy, P2.5). |
 | **Effect class** | The label attached to every refactoring move: `codify` (restates what the law already requires) · `clarify` (resolves ambiguity without changing substance) · `fill_gap` (states explicitly what was implied but nowhere stated) · `change` (alters what the law requires). |
 | **Redesign Backlog** | In refactor mode: the parked list of all `change`-class findings the program refuses to act on, held for a future redesign program. In redesign mode: the intake queue feeding P3D. |
@@ -256,6 +257,7 @@ Phase 3 has two passes. **The refactor pass (P3.1–P3.7) runs in both modes** �
 
 - **P4.1** Plan the consolidated instrument set: organized by the Target Blueprint's structure (obligation families), not by historical accretion or issuing-agency convenience. Drafting targets only the **mutable core** tier; fixed-constraint materials are implemented as invariants the drafts must satisfy, never as text to rewrite.
 - **P4.2** Draft each consolidated instrument. Every provision MUST carry a **blueprint hook** — the Target Blueprint element it implements. A provision with no hook is a deviation (P4.4).
+- **P4.2a** *(MAY precede or accompany P4.2)* Produce the **Redline** per `spec/56`: amendment-form drafts, one or more per finalized operation, with verbatim current text, pinpoint citations, proposed text, repeals, and a complete conforming-amendment sweep. Each entry is dispositioned ⚖ (Policy Reviewer; Principal for `change`-class; Program Owner for deviations). The Redline expresses ratified changes against legacy text; it is not direct legacy editing (OR-2, ADR-024).
 - **P4.3** Build the **Crosswalk** as drafting proceeds, not after: legacy → consolidated (each legacy provision: `subsumed` at ⟨destination⟩ / `repealed` with reason / `retained` with reason — large `retained` buckets SHOULD be challenged as triage avoidance) and consolidated → legacy (each drafted provision: its source provisions and blueprint hook).
 - **P4.4** Maintain a **Deviation Register**: any drafted text not derivable from the Target Blueprint, and any blueprint element not implemented in the drafts. Deviations are permitted only with a logged ⚖ disposition; the register ships with the drafts — deviations are *visible by construction*.
 - **P4.5** Run drafting invariants: no dangling cross-references; one defined term, one definition, used consistently; every legacy provision appears in the Crosswalk exactly once (OR-5); **effect-class audit** — a diff of the drafts against the baseline (refactor mode: the Derived Blueprint; redesign mode: the Refactored Blueprint) MUST surface no `change`-class content that lacks a logged P3/P3D operation with disposition. In refactor mode this is the check that cleanup claims are true; in redesign mode it is the check that every policy change is one the Principal actually decided.
@@ -304,6 +306,7 @@ Phase 3 has two passes. **The refactor pass (P3.1–P3.7) runs in both modes** �
 | Target Blueprint | P3 | P4–P5 | Ratified + frozen; the living spec post-cutover |
 | Redesign Backlog | P3 | P3D.7 *(redesign)* or a future program *(refactor)* | Never silently dropped |
 | Consolidated Rulebook drafts | P4 | P5 | Blueprint hooks mandatory |
+| Redline | P4.2a | P4.6, P5.3; Authority drafters | Word tracked changes + side-by-side table; every entry traces to a finalized operation |
 | Crosswalk | P4 | P5; public | Two-way; complete |
 | Deviation Register | P4 | P5 | Visible by construction |
 | Cutover Package | P5 | Authority | Advisory deliverable |
