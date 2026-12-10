@@ -70,7 +70,7 @@
           "fidelity": {
             "type": "object",
             "properties": {
-              "quote_match": { "type": "boolean" },
+              "quote_match": { "type": ["boolean", "null"], "description": "null only when the source text is not held in the corpus (e.g. licensed text not redistributed); the entry then shows a placeholder and links to the source" },
               "draft_effect_class": { "type": "string" },
               "deviation": { "type": "boolean", "description": "true when the draft's effect exceeds the ratified operation's" }
             }

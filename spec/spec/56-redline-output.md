@@ -110,6 +110,11 @@ for sources with stable public addresses (eCFR for CFR sections, the U.S. Code s
 statutes); otherwise the locator text alone, shown as "no public link". A quote that
 cannot be located is a blocking error for that entry, not a guess.
 
+Some sources are in the manifest but their text is not held in the corpus (for example
+FINRA notices, which are not redistributed). Entries against them show a placeholder for
+the current text, link to the source, and record the quote check as not possible
+(`quote_match: null`). The reviewer must check those entries against the source.
+
 ### 5.2 Drafting the proposed text (model-assisted, tightly bounded)
 
 For each finalized operation, the model receives the operation, its rationale and
