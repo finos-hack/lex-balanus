@@ -274,3 +274,22 @@ sign-in, with append-only history intact. Schema: `decision_log_entry` and
 `purpose_statement` gain `identity_assurance` in the same change. Open: whether to
 append a covering entry citing this ADR to each published example program (a
 Program Owner act).
+
+**ADR-024 — Redline is derived drafting, not direct legacy editing.** `proposed`
+Context: spec 56 adds a Redline (P4.2a): exact strike-and-insert changes to legacy
+instruments, plus repeals and conforming amendments, in Word tracked changes and a
+side-by-side table. OR-2 prohibits "direct legacy-provision editing" and requires
+all drafting to come from the ratified Target Blueprint; a redline looks, on its
+face, like editing legacy text. Decision (proposed): (1) A Redline entry is
+permitted only as the amendment-form expression of a finalized Phase-3 operation,
+or as a conforming entry whose parent is one (RL-1). It changes nothing in the
+blueprint and adds no change the ratified record does not hold; a change first
+found while drafting goes back to Phase 3, never into the Redline. (2) OR-2's ban
+stands for any edit not so derived. (3) Each entry is fidelity-checked against the
+ratified operation's effect class; a stronger draft is a Deviation needing a logged
+Program Owner disposition, and in refactor mode a `change`-class draft is rejected.
+(4) Entries touching fixed-constraint tiers are labeled `legislation` and presented
+as recommendations, not amendments the Authority can make. Consequence: the
+amendment form agencies actually issue becomes available without loosening OR-2.
+Schema: `schemas/redline_set.schema.json` added in the same change. Instruction set
+0.4 adds P4.2a and the Redline definition.
