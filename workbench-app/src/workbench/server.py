@@ -32,7 +32,7 @@ from fastapi.responses import FileResponse, HTMLResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import datadir
+from . import __version__, datadir
 from . import acquire, corpus_report, explorations as explorations_mod, fields as fields_mod, purpose_report, crosswalk as crosswalk_mod, defect_report, discover as discover_mod, distill, manifest, package as package_mod, policy as policy_mod, presets as presets_mod, programs_admin, redesign as redesign_mod, refactor as refactor_mod, render, storage
 from .config import load_registry
 from .router import (
@@ -476,7 +476,7 @@ def create_app(root: Optional[str | Path] = None, transport=None, api_key: Optio
             print(f"  NOTE: programs found in the old location {root / 'programs'}: {', '.join(stray)}"
                   f" — move them into {data_root / 'programs'} to see them in the app.")
     state = ServerState(root, transport=transport, api_key=api_key, data=data_root)
-    app = FastAPI(title="Lex Balanus", version="0.1 (M1)")
+    app = FastAPI(title="Lex Balanus", version=__version__)
     app.state.wb = state  # test hook
     _stamps_lock = threading.Lock()
 
@@ -527,7 +527,7 @@ def create_app(root: Optional[str | Path] = None, transport=None, api_key: Optio
 
     @app.get("/healthz")
     def healthz():
-        return {"ok": True}
+        return {"ok": True, "version": __version__}
 
     def _router_call(task_id: str, messages: list[dict], pid: Optional[str] = None):
         # A program's model choices are its ratified policy (spec/55 §4). They are

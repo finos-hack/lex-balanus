@@ -12,6 +12,12 @@ Sign off each commit with `git commit -s`, which adds a line like:
 By signing off you certify that you wrote the contribution, or otherwise have
 the right to submit it under this project's licences.
 
+## Versioning
+
+The app follows Semantic Versioning. If your PR changes the app, add a line under
+**Unreleased** in [CHANGELOG.md](CHANGELOG.md); that file also explains how releases
+are bumped and tagged. Spec documents keep their own version headers (ADR-002).
+
 ## Licences
 
 - Code and schemas: Apache License 2.0 (`LICENSE`)
